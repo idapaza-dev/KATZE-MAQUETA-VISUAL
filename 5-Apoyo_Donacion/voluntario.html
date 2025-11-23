@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voluntariado - Katze Comunidad Felina</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-5xl px-4 md:px-10">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-slate-50">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">Katze Comunidad Felina</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal" href="#">Adopt</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">Volunteer</a>
+<a class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal" href="#">Donate</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-slate-900 text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Contact Us</span>
+</button>
+</div>
+</header>
+<main class="flex flex-col gap-10 md:gap-16 mt-6 md:mt-10">
+<!-- HeroSection -->
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4" data-alt="A smiling volunteer petting a small calico cat, both looking happy." style='background-image: linear-gradient(rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrSeATcGF8yKFghFaiv8dWEeI_C19HzJts0XrktVvIYR19QxFfFtBZzsX3QRyJo7tZ3rIMPArhHdRAM8o1QAWFbXGhJNP15OvkTyHzPviNNVdO4YWCte2OZmX17Ha-HqquwfUNnCThdwukBBp1Mm4l05c4dTZDl-qOTY6GP2P2koxNlqn7x6wJJydE6ui3sciwrg2NwbvOXzLogH-Rq-A8wnkPTMQP23ajCBi0ISkTRmugEj5oekEtknwdp-nFU2_6nbjBXgL0e24");'>
+<div class="flex flex-col gap-2 text-center max-w-2xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Your hands can save lives. Join our team of volunteers.</h1>
+<h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Make a real difference in the lives of cats in need by giving your time and love.</h2>
+</div>
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-slate-900 text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em]" href="#apply-now">
+<span class="truncate">Become a Volunteer</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Sticky Chips/Sub-menu -->
+<div class="sticky top-0 z-10 bg-background-light dark:bg-background-dark py-2">
+<div class="flex gap-3 p-3 flex-wrap justify-center border-b border-primary/20">
+<a class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4" href="#ways-to-help">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Ways to Help</p>
+</a>
+<a class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4" href="#requirements">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Requirements</p>
+</a>
+<a class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4" href="#testimonials">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Testimonials</p>
+</a>
+<a class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-4" href="#apply-now">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Apply Now</p>
+</a>
+</div>
+</div>
+<!-- Ways to Help Section -->
+<section class="scroll-mt-20" id="ways-to-help">
+<h2 class="text-slate-900 dark:text-slate-50 text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-center">Find Your Way to Help</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 p-4">
+<div class="flex flex-1 gap-3 rounded-lg border border-primary/30 bg-background-light dark:bg-background-dark p-4 flex-col text-center items-center">
+<div class="text-primary"><span class="material-symbols-outlined text-4xl">cottage</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight">Foster Care</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Provide a temporary, loving home for cats before they are adopted.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-primary/30 bg-background-light dark:bg-background-dark p-4 flex-col text-center items-center">
+<div class="text-primary"><span class="material-symbols-outlined text-4xl">local_shipping</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight">Transport</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Help us get cats to vet appointments and adoption events.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-primary/30 bg-background-light dark:bg-background-dark p-4 flex-col text-center items-center">
+<div class="text-primary"><span class="material-symbols-outlined text-4xl">celebration</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight">Events</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Assist in setting up and running our adoption fairs and fundraisers.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-primary/30 bg-background-light dark:bg-background-dark p-4 flex-col text-center items-center">
+<div class="text-primary"><span class="material-symbols-outlined text-4xl">share</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight">Social Media</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Spread the word about our mission and available cats on social networks.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Requirements Section -->
+<section class="scroll-mt-20 px-4" id="requirements">
+<h2 class="text-slate-900 dark:text-slate-50 text-3xl font-bold leading-tight tracking-[-0.015em] pb-3 pt-5 text-center">What you need to become a hero for our cats</h2>
+<div class="max-w-3xl mx-auto mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex items-start gap-4 p-4 rounded-lg bg-primary/10 dark:bg-primary/20">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-slate-900 font-bold text-lg">1</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-50 font-bold">Be of Legal Age</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">You must be over 18 years old to volunteer with us.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-lg bg-primary/10 dark:bg-primary/20">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-slate-900 font-bold text-lg">2</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-50 font-bold">Time Commitment</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">A minimum commitment of a few hours per week is required.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-lg bg-primary/10 dark:bg-primary/20">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-slate-900 font-bold text-lg">3</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-50 font-bold">Love for Animals</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">A deep passion and respect for cats is essential.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-lg bg-primary/10 dark:bg-primary/20">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-slate-900 font-bold text-lg">4</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-50 font-bold">Follow Protocols</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Adherence to our care and safety guidelines is mandatory.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="scroll-mt-20 px-4" id="testimonials">
+<h2 class="text-slate-900 dark:text-slate-50 text-3xl font-bold leading-tight tracking-[-0.015em] pb-3 pt-5 text-center">Voices of Our Community</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-6">
+<div class="flex flex-col items-center text-center p-6 rounded-xl border border-primary/30 bg-background-light dark:bg-background-dark">
+<img alt="Portrait of a male volunteer" class="w-24 h-24 rounded-full object-cover mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp0vRASvkOYDVjfeNSQLDsGD7f6dWToztw1mj7Yf9nByEb5fFR2UDcWKQI58sthfpuaRdWXFdhlA5we8FQsh6xw4SXBKLtW2a6RCLDyCrq3-iinwNeTFn0_Nz9xAjDjT_utBnLsUoUKzDGCyRroRi4Koa9TDunKGbPHgW4jpzYkJmyoNcMkpsgUevqudHZVLlsxcSdidaVHAVBNxXPJGcHnD0xHziwaGUju3mH2LPSVe6oispfDw1VzBBKsfL5oyORSgP4ss84tYo"/>
+<p class="text-slate-600 dark:text-slate-400 italic mb-4">"Volunteering here has been one of the most rewarding experiences of my life. Seeing a shy cat blossom and find a forever home is priceless."</p>
+<h4 class="text-slate-900 dark:text-slate-50 font-bold">Carlos M.</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Foster Parent</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 rounded-xl border border-primary/30 bg-background-light dark:bg-background-dark">
+<img alt="Portrait of a female volunteer" class="w-24 h-24 rounded-full object-cover mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1edtp2gVdsKLzRkm5rjMlVpiUyzt5LPtlYjgxkO7iuJAhI5dcghqO7N0KSblvR2mkM_FCoWi5LyzRmzRz19kgEnrIbNPA06powhoLBr5gRkloy0_70FtS_64tDWBsLc6tTjPpiftRmMa8Yy8h5oaNxQvGugkWNHDzQhPsPtn1wfQjMKynr5QlJ-Ujijra49-qtXKWO_6E31ykVVE-4QW6zqiZ8qqEIk_YEGanHdFgSpRhOTaybbHvbEhoXFZqbx_oq2RMW75rdnI"/>
+<p class="text-slate-600 dark:text-slate-400 italic mb-4">"I help with transport, and every trip feels like I'm part of a life-saving mission. The team is fantastic and so appreciative of every little help."</p>
+<h4 class="text-slate-900 dark:text-slate-50 font-bold">Ana G.</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Transport Volunteer</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 rounded-xl border border-primary/30 bg-background-light dark:bg-background-dark">
+<img alt="Portrait of another female volunteer" class="w-24 h-24 rounded-full object-cover mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzM14nbNZm3GodBHv8p0chFh5b7-N9Xj63YxpsGb9dl2-nUu0pr_XInCK1Ind7tBotvoCBDfxgTcgoZ_jpmYfZ00EI0uJtIgC3mT6227SfhdyZsaGCvoeKZkGlqFAYr3OSBwc5_fRM8bReXIUiiiiUG_d842wq4c7vdghYGp4MDIyBNOs2qAlu1tWjEfHiQgn6vIOcO52iLlmKJ5qn4Hbhe0punKwZrksEf4FqNTrflTMmITTruEKrSwxQQcE_4vFYXrSi5jwnT24"/>
+<p class="text-slate-600 dark:text-slate-400 italic mb-4">"The adoption events are pure joy. Being there when a family meets their new furry member is an incredible feeling. It's why I keep coming back."</p>
+<h4 class="text-slate-900 dark:text-slate-50 font-bold">Lucia R.</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Event Volunteer</p>
+</div>
+</div>
+</section>
+<!-- Application Form Section -->
+<section class="scroll-mt-20 px-4" id="apply-now">
+<div class="bg-background-light dark:bg-background-dark border border-primary/30 rounded-xl p-6 sm:p-8 lg:p-12">
+<h2 class="text-slate-900 dark:text-slate-50 text-3xl font-bold leading-tight tracking-[-0.015em] text-center">Ready to make a difference? Apply here.</h2>
+<p class="text-center text-slate-600 dark:text-slate-400 mt-2 mb-8">Complete the form below and we will contact you shortly.</p>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+<!-- Personal Information -->
+<h3 class="text-slate-900 dark:text-slate-50 text-xl font-bold md:col-span-2">1. Personal Information</h3>
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="full-name">Full Name</label>
+<input class="mt-1 block w-full rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="full-name" name="full-name" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="email">Email Address</label>
+<input class="mt-1 block w-full rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="email" name="email" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="phone">Phone Number</label>
+<input class="mt-1 block w-full rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="phone" name="phone" type="tel"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="birth-date">Date of Birth</label>
+<input class="mt-1 block w-full rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="birth-date" name="birth-date" type="date"/>
+</div>
+<!-- Availability -->
+<h3 class="text-slate-900 dark:text-slate-50 text-xl font-bold md:col-span-2 mt-4">2. Availability and Interests</h3>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300">Which days are you available?</label>
+<div class="mt-2 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2">
+<label class="flex items-center gap-2 p-2 rounded border border-slate-300 dark:border-slate-600"><input class="rounded text-primary focus:ring-primary" type="checkbox"/> Mon</label>
+<label class="flex items-center gap-2 p-2 rounded border border-slate-300 dark:border-slate-600"><input class="rounded text-primary focus:ring-primary" type="checkbox"/> Tue</label>
+<label class="flex items-center gap-2 p-2 rounded border border-slate-300 dark:border-slate-600"><input class="rounded text-primary focus:ring-primary" type="checkbox"/> Wed</label>
+<label class="flex items-center gap-2 p-2 rounded border border-slate-300 dark:border-slate-600"><input class="rounded text-primary focus:ring-primary" type="checkbox"/> Thu</label>
+<label class="flex items-center gap-2 p-2 rounded border border-slate-300 dark:border-slate-600"><input class="rounded text-primary focus:ring-primary" type="checkbox"/> Fri</label>
+<label class="flex items-center gap-2 p-2 rounded border border-slate-300 dark:border-slate-600"><input class="rounded text-primary focus:ring-primary" type="checkbox"/> Sat</label>
+<label class="flex items-center gap-2 p-2 rounded border border-slate-300 dark:border-slate-600"><input class="rounded text-primary focus:ring-primary" type="checkbox"/> Sun</label>
+</div>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="interest">What areas are you interested in?</label>
+<select class="mt-1 block w-full rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="interest" name="interest">
+<option>Foster Care</option>
+<option>Transport</option>
+<option>Events</option>
+<option>Social Media</option>
+<option>Anywhere I'm needed</option>
+</select>
+</div>
+<!-- Additional Information -->
+<h3 class="text-slate-900 dark:text-slate-50 text-xl font-bold md:col-span-2 mt-4">3. Experience</h3>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" for="experience">Tell us about any relevant experience with animals.</label>
+<textarea class="mt-1 block w-full rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="experience" name="experience" rows="4"></textarea>
+</div>
+<div class="md:col-span-2 flex justify-end">
+<button class="w-full md:w-auto flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary text-slate-900 text-base font-bold leading-normal tracking-[0.015em]" type="submit">
+<span class="truncate">Submit Application</span>
+</button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="mt-16 border-t border-primary/20 pt-8 pb-8 px-4">
+<div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+<p class="text-sm text-slate-600 dark:text-slate-400">© 2024 Katze Comunidad Felina. All rights reserved.</p>
+<div class="flex gap-4">
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary" href="#">Facebook</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary" href="#">Instagram</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

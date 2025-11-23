@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Solicitudes de Adopción - Katze</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#1b140d] dark:text-[#f3ede7]">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="w-64 flex-shrink-0 bg-[#fcfaf8] dark:bg-[#2c2115] p-4">
+<div class="flex h-full flex-col justify-between">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Logo de Katze Comunidad Felina" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBf3LgJoeacxANpO6TZgc8kJQ5ZJ3Y_fvVKPMIS0Oat7F62ggR_EWhN2BwBtrtwYZtDD8LbtphKK1jyUtoo3031iqErLuhgOgb5F7UGz3JobQBxH9CbW3Qvo3ImBvGLHmT2_nbUQe7jVI67AwS9PIYyDiLCCVQSpiMMpiGtWqmlRfia85xQjCkwMr-AZA2FGBHOuipAHwEiFxduqYmXHnYXZ-RdZhSlKrkOAvzfcrGnKW8F9lOiaYnTlMNQ__b6KpX4UHLfg7iEN5c");'></div>
+<div class="flex flex-col">
+<h1 class="text-base font-medium leading-normal text-[#1b140d] dark:text-[#f3ede7]">Katze</h1>
+<p class="text-sm font-normal leading-normal text-[#9a734c] dark:text-[#a18a73]">Comunidad Felina</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 text-[#1b140d] dark:text-[#f3ede7] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f] rounded-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#1b140d] dark:text-[#f3ede7] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f] rounded-lg" href="#">
+<span class="material-symbols-outlined">pets</span>
+<p class="text-sm font-medium leading-normal">Gatos</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-xl bg-[#f3ede7] dark:bg-primary/20 text-[#1b140d] dark:text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">description</span>
+<p class="text-sm font-medium leading-normal">Solicitudes</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#1b140d] dark:text-[#f3ede7] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f] rounded-lg" href="#">
+<span class="material-symbols-outlined">event</span>
+<p class="text-sm font-medium leading-normal">Eventos</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#1b140d] dark:text-[#f3ede7] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f] rounded-lg" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-sm font-medium leading-normal">Donaciones</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-[#1b140d] dark:text-[#f3ede7] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f] rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Ajustes</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#1b140d] dark:text-[#f3ede7] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f] rounded-lg" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium leading-normal">Salir</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="w-full">
+<!-- PageHeading -->
+<header class="mb-6">
+<p class="text-4xl font-black leading-tight tracking-[-0.033em] text-[#1b140d] dark:text-[#f3ede7]">Gestión de Solicitudes de Adopción</p>
+</header>
+<!-- Search and Filters -->
+<div class="flex flex-col md:flex-row gap-4 mb-4">
+<!-- SearchBar -->
+<div class="flex-grow">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="flex items-center justify-center pl-4 rounded-l-xl border-r-0 bg-[#f3ede7] dark:bg-[#3a2d1f] text-[#9a734c] dark:text-[#a18a73]">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl focus:outline-0 focus:ring-0 border-none h-full placeholder:text-[#9a734c] dark:placeholder:text-[#a18a73] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal bg-[#f3ede7] dark:bg-[#3a2d1f] text-[#1b140d] dark:text-[#f3ede7]" placeholder="Buscar por nombre de solicitante o animal..." value=""/>
+</div>
+</label>
+</div>
+<!-- Chips/Filters -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2">
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-primary text-white px-4">
+<p class="text-sm font-medium leading-normal">Todas</p>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-[#f3ede7] dark:bg-[#3a2d1f] hover:bg-[#e7dbcf] dark:hover:bg-[#493928] px-4">
+<p class="text-sm font-medium leading-normal text-[#1b140d] dark:text-[#f3ede7]">Nuevas</p>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-[#f3ede7] dark:bg-[#3a2d1f] hover:bg-[#e7dbcf] dark:hover:bg-[#493928] px-4">
+<p class="text-sm font-medium leading-normal text-[#1b140d] dark:text-[#f3ede7]">En Revisión</p>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-[#f3ede7] dark:bg-[#3a2d1f] hover:bg-[#e7dbcf] dark:hover:bg-[#493928] px-4">
+<p class="text-sm font-medium leading-normal text-[#1b140d] dark:text-[#f3ede7]">Aprobadas</p>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-[#f3ede7] dark:bg-[#3a2d1f] hover:bg-[#e7dbcf] dark:hover:bg-[#493928] px-4">
+<p class="text-sm font-medium leading-normal text-[#1b140d] dark:text-[#f3ede7]">Rechazadas</p>
+</button>
+</div>
+</div>
+<!-- Table -->
+<div class="w-full @container">
+<div class="overflow-hidden rounded-xl border border-[#e7dbcf] dark:border-[#3a2d1f] bg-[#fcfaf8] dark:bg-[#2c2115]">
+<div class="overflow-x-auto">
+<table class="min-w-full">
+<thead>
+<tr class="bg-[#fcfaf8] dark:bg-[#2c2115]">
+<th class="px-4 py-3 text-left text-sm font-medium text-[#1b140d] dark:text-[#f3ede7]">Solicitante</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-[#1b140d] dark:text-[#f3ede7]">Animal de Interés</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-[#1b140d] dark:text-[#f3ede7]">Fecha de Envío</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-[#1b140d] dark:text-[#f3ede7]">Estado</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-[#9a734c] dark:text-[#a18a73]">Acciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-t border-t-[#e7dbcf] dark:border-t-[#3a2d1f]">
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#1b140d] dark:text-[#f3ede7]">Elena Rodríguez</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10" data-alt="Foto del gato Mochi" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2IcLyBv8wzKRXDpMi7Dsvarc46jR1kjspEUWUTt1GcArpBQuPPiqCY_C4xQsOg5jcC1RM23hh__390DedaJuAfa76j51tQjJIpI8ZLnLiPyRHzPDgKlXdGa1DnP_0QGpXJWQCyv-XUOOnzxWQ3RKMZuEpnqRfQbzL_B1qnoPRyZ_55RnQu33mS5xKQcAqikHIrxovGpEktpW84rvsZXkdqJJboNrdGusmKKVt7ckJXlsHUfnNERkywmMRhNMLHZFFBCgqUspEJj0");'></div>
+<span class="text-[#1b140d] dark:text-[#f3ede7]">Mochi</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#9a734c] dark:text-[#a18a73]">2023-10-26 14:30</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<span class="inline-flex items-center justify-center rounded-full h-7 px-3 bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-300 text-xs font-medium">Aprobada</span>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-bold tracking-[0.015em]">
+<a class="text-[#9a734c] dark:text-primary hover:underline" href="#">Ver Detalles</a>
+</td>
+</tr>
+<tr class="border-t border-t-[#e7dbcf] dark:border-t-[#3a2d1f]">
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#1b140d] dark:text-[#f3ede7]">Carlos Pérez</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10" data-alt="Foto del gato Simba" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBM4bl7wKzBdFfkInSxtfFWhRPBGzFdskB-Nd8oXW7mRkG-aykD824H6nd6Wnw4WyrgiPqmzJ2PqPDg0ddgYnXTHVEHXMmzhbmS4k1U40nA-rKTIS9o90nw_0johrSKI5fL8g1EIcabPLJMqo2JaWQvRBvpaeqosb3_uiEEtBCFC7q5vD9D1u0BCuk9zwAnRO_i9MNrdce68MCdFFe9QzIimdAo3wgWFGsE5N9cMXwfTZLSw43ZYcd0GaFkJOdFWl0AB5drJu1INI");'></div>
+<span class="text-[#1b140d] dark:text-[#f3ede7]">Simba</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#9a734c] dark:text-[#a18a73]">2023-10-26 11:15</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<span class="inline-flex items-center justify-center rounded-full h-7 px-3 bg-yellow-100 dark:bg-yellow-900/40 text-yellow-800 dark:text-yellow-300 text-xs font-medium">En Revisión</span>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-bold tracking-[0.015em]">
+<a class="text-[#9a734c] dark:text-primary hover:underline" href="#">Ver Detalles</a>
+</td>
+</tr>
+<tr class="border-t border-t-[#e7dbcf] dark:border-t-[#3a2d1f]">
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#1b140d] dark:text-[#f3ede7]">Ana Gómez</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10" data-alt="Foto de la gata Luna" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfFWWoNtqLBwqPFtHnPcL6rS1QiY0xlM1-yawT3JEHND7mZ8w-y_RPFEe7Z9JtqP6ZuZegUb_odXXyjKov4VaAoz8dkFfKSVKjhW0N6N-1jufPy3xZYivXp9yHeK--RH5eeSNcQ27ish8hfYIjtB4DLgxfFKADXo0sb8U8z0NxagN7hWDAw0AuNGshnq9Nsv7ORo7-36Sm4OY-ouOhb8QiWvEpUKe_Y9FpoNljjdhg71NGupDrWWxH71MqJdZSPO7PYw9Yp5KjDFc");'></div>
+<span class="text-[#1b140d] dark:text-[#f3ede7]">Luna</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#9a734c] dark:text-[#a18a73]">2023-10-25 18:00</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<span class="inline-flex items-center justify-center rounded-full h-7 px-3 bg-red-100 dark:bg-red-900/40 text-red-800 dark:text-red-300 text-xs font-medium">Rechazada</span>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-bold tracking-[0.015em]">
+<a class="text-[#9a734c] dark:text-primary hover:underline" href="#">Ver Detalles</a>
+</td>
+</tr>
+<tr class="border-t border-t-[#e7dbcf] dark:border-t-[#3a2d1f]">
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#1b140d] dark:text-[#f3ede7]">Javier Fernández</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10" data-alt="Foto del gato Neko" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAOfndTbHZU6mSOR4BT1xK8KDOE2-Tzv6oafWbAb_5EZERGhK9AWlKIqgUGMWaos_5rSRGjhQ0PW-c8eshYokUxgZmIPRer06_hTMl_hqp4nCHloLjUHdjrp7veBYqldCw4-ODL7sOVcaEB_mH6PnFroevgDE6ZCmN2TvQ4-llyyuCvD49KVgX4viInHEUdzBrGm7XFkNdAb6wk_uMBIcHrd3fRVizrIS6-aDTMiXD8BCKJhXJGP0-_64Ooxs57OM058ZKJSWnfJkE");'></div>
+<span class="text-[#1b140d] dark:text-[#f3ede7]">Neko</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal text-[#9a734c] dark:text-[#a18a73]">2023-10-25 09:45</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal">
+<span class="inline-flex items-center justify-center rounded-full h-7 px-3 bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 text-xs font-medium">Nueva</span>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-bold tracking-[0.015em]">
+<a class="text-[#9a734c] dark:text-primary hover:underline" href="#">Ver Detalles</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-6 flex justify-between items-center">
+<span class="text-sm text-[#9a734c] dark:text-[#a18a73]">Mostrando 1-4 de 25 solicitudes</span>
+<div class="flex gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg border border-[#e7dbcf] dark:border-[#3a2d1f] bg-[#fcfaf8] dark:bg-[#2c2115] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f]">
+<span class="material-symbols-outlined text-[#1b140d] dark:text-[#f3ede7]">chevron_left</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg border border-[#e7dbcf] dark:border-[#3a2d1f] bg-[#fcfaf8] dark:bg-[#2c2115] hover:bg-[#f3ede7] dark:hover:bg-[#3a2d1f]">
+<span class="material-symbols-outlined text-[#1b140d] dark:text-[#f3ede7]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

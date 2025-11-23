@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Katze Comunidad Felina - Rescate y Adopción de Gatos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ee8c2b",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#1b140d] dark:text-background-light">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="mx-auto flex max-w-6xl items-center justify-between whitespace-nowrap border-b border-solid border-[#f3ede7] dark:border-white/10 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-[#1b140d] dark:text-background-light">Katze Comunidad Felina</h2>
+</div>
+<div class="hidden flex-1 items-center justify-end gap-8 md:flex">
+<div class="flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-[#1b140d] dark:text-background-light hover:text-primary dark:hover:text-primary" href="#">Adoptar</a>
+<a class="text-sm font-medium leading-normal text-[#1b140d] dark:text-background-light hover:text-primary dark:hover:text-primary" href="#">Cómo Ayudar</a>
+<a class="text-sm font-medium leading-normal text-[#1b140d] dark:text-background-light hover:text-primary dark:hover:text-primary" href="#">Sobre Nosotros</a>
+<a class="text-sm font-medium leading-normal text-[#1b140d] dark:text-background-light hover:text-primary dark:hover:text-primary" href="#">Contacto</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-[#1b140d] text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90">
+<span class="truncate">Donar</span>
+</button>
+</div>
+<button class="md:hidden text-[#1b140d] dark:text-background-light">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<div class="mx-auto flex max-w-6xl flex-col px-4 sm:px-10 py-5">
+<div class="@container">
+<div class="flex flex-col gap-6 px-0 sm:px-4 py-10 @[864px]:flex-row @[480px]:gap-8">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl @[480px]:h-auto @[480px]:min-w-[400px] @[864px]:w-full" data-alt="A curious and friendly cat looking at the camera" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3IilJAXt2Wfn_NKDt_pflikFRFZ0RYyWbjaj1KITiYtIg8R9E9LU3MeqDMGsIDa64cE7jIa_puz3Ekn7OTn-2Kwe0AMYJMLxGBnosfFqLyZRYSeWyROGBzlxAlzGOxZ-JgbClr2zMmyHHCEv3CfoUYOub69if_Mhtd2yrmyg8OCEE5-1pa2evxYJOSHN3AMJP-HzuizzK5bwhsU3V00Oepl63to0YbxrWltuqHdC_KBLDyuwP5T6CXzUDHsj4hOBvNRMhkY0ogYM");'></div>
+<div class="flex flex-col gap-6 @[480px]:min-w-[400px] @[480px]:gap-8 @[864px]:justify-center">
+<div class="flex flex-col gap-2 text-left">
+<h1 class="text-[#1b140d] dark:text-background-light text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Encuentra a tu nuevo mejor amigo</h1>
+<h2 class="text-[#1b140d] dark:text-gray-300 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Dale un hogar amoroso a un gato necesitado. Conoce a nuestros adorables felinos listos para adopción.</h2>
+</div>
+<button class="flex w-fit min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-[#1b140d] text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-90">
+<span class="truncate">Ver nuestros gatos</span>
+</button>
+</div>
+</div>
+</div>
+<h2 class="text-[#1b140d] dark:text-background-light text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Conoce a algunos de nuestros gatos</h2>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4">
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="A playful orange tabby cat named Milo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqekHAAfSDN4hsybWP42Wmwh1YzOsylbLFIAj-GsekTPrhSh1xsFNy0S-ZCd4URzhf7XvqCBv6RXXidHThIuzTZ1VRMaSCusEO7x1rnnfhRqcZl5bb9bs7KT77ideWhX-9wiyKy3B4U3G5orkc7QIs1Z1XEjB-1MR2VILM9qyowj-cTaLKkhLpCMTzlNINN6ariFBwvdmqr3QKwuteqj6caK5MGIJyCTnTzdAnv0HY4EnzD_FS1Gm8r3x-zKa3IJB56wjQKsaQXVw");'></div>
+</div>
+<div>
+<p class="text-[#1b140d] dark:text-background-light text-base font-medium leading-normal">Milo</p>
+<p class="text-[#9a734c] dark:text-gray-400 text-sm font-normal leading-normal">Juguetón</p>
+<a class="text-primary text-sm font-medium leading-normal underline" href="#">Saber más</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="A calm white cat with blue eyes named Luna" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfw75gvsJf50wsel--FnvnITlkzHBEjH5YrP59wHotmDsYGZKFmG53m4fCA-01UvSa_CQVkfqxy3i6yAgsw91cBqeWpqDFn03jubx3nJ1-irqOsZ6-x8DhJOfcs62n_41-hXQf32qRr8fYIRMp7lwu2zG_uBNc_XonI2XnrSD3R2BuXX4jhzVUfR3CLLQB1aycW9mOK2XbJrcZ-ZDq95xbmpPQON-QBAU0YpZ0PfDqi3_NpJ7qc-MAK0dCXW4mW_YKQOPDmnnxrxs");'></div>
+</div>
+<div>
+<p class="text-[#1b140d] dark:text-background-light text-base font-medium leading-normal">Luna</p>
+<p class="text-[#9a734c] dark:text-gray-400 text-sm font-normal leading-normal">Tranquila</p>
+<a class="text-primary text-sm font-medium leading-normal underline" href="#">Saber más</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="A curious gray tabby cat named Simba" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQz7a4qfO0faR-HE-AFmTrdB7T12a80UOnTAWtgc9-RkYp9CRS8rZxBkg0Tn5vnkbNjf-wb6lkOaOp37P619rwWEuxQDTytWZboj7BqSVxXwk6Rd24ahOM60a8dP_qXuz6QLXla092z_8yzxWkgASCmvVG1eYfiI-mwPobEN5Opoi0JX-XHHMfUGNwHsiEiUnCFlvb9jONHHvJaI3_zJS87MeZHMK10szZIHMD8EUCwaUaMLQieiG45F1DGqHefVvIscGAH4FmNqU");'></div>
+</div>
+<div>
+<p class="text-[#1b140d] dark:text-background-light text-base font-medium leading-normal">Simba</p>
+<p class="text-[#9a734c] dark:text-gray-400 text-sm font-normal leading-normal">Curioso</p>
+<a class="text-primary text-sm font-medium leading-normal underline" href="#">Saber más</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" data-alt="A fluffy calico cat named Cleo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvEn7ZlBslvABafq6Vq6AXCp1dmtvxHshgqwqtfENewF5bCDGGxX4v52-cBMUAzz9Ba2vW2rKfmNk3bD1yCbj1ZXA-btxg1dFdcSj_QLUPMEda61NC3W0JsdKGkcNuqD7tYjBCULqduTncRWVBQjIRaQi9n_8ua6NxGGTujFdO-Pvuwi_tAgZUQdGdeWUx6b-hndXj4Ak9PcnQFX0JIExCcW_XSsFPbOfs2dnEc3r9qL2y3nUuu3vXMAaeBdkbT70GjJUPVMF0nFY");'></div>
+</div>
+<div>
+<p class="text-[#1b140d] dark:text-background-light text-base font-medium leading-normal">Cleo</p>
+<p class="text-[#9a734c] dark:text-gray-400 text-sm font-normal leading-normal">Cariñosa</p>
+<a class="text-primary text-sm font-medium leading-normal underline" href="#">Saber más</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-10 px-4 py-10 @container">
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-4">
+<h1 class="text-[#1b140d] dark:text-background-light tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">Nuestra Misión</h1>
+<p class="text-[#1b140d] dark:text-gray-300 text-base font-normal leading-normal max-w-[720px]">En Katze Comunidad Felina, nos dedicamos a rescatar, rehabilitar y encontrar hogares permanentes para gatos abandonados y maltratados. Creemos que cada gato merece una segunda oportunidad para una vida llena de amor y seguridad.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-[#1b140d] text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] w-fit hover:bg-opacity-90">
+<span class="truncate">Sobre nosotros</span>
+</button>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-4 p-0">
+<div class="flex flex-1 gap-4 rounded-lg border border-[#e7dbcf] dark:border-white/10 bg-background-light dark:bg-background-dark p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">volunteer_activism</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-[#1b140d] dark:text-background-light text-base font-bold leading-tight">Donar</h2>
+<p class="text-[#9a734c] dark:text-gray-400 text-sm font-normal leading-normal">Tu contribución nos ayuda a cubrir gastos veterinarios, comida y refugio. Cada donación marca la diferencia.</p>
+<a class="text-primary text-sm font-medium leading-normal mt-2" href="#">Dona ahora</a>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-[#e7dbcf] dark:border-white/10 bg-background-light dark:bg-background-dark p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-[#1b140d] dark:text-background-light text-base font-bold leading-tight">Ser voluntario</h2>
+<p class="text-[#9a734c] dark:text-gray-400 text-sm font-normal leading-normal">Únete a nuestro equipo y ayúdanos con el cuidado diario, eventos de adopción y más. ¡Tu tiempo es un regalo!</p>
+<a class="text-primary text-sm font-medium leading-normal mt-2" href="#">Aplica aquí</a>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-[#e7dbcf] dark:border-white/10 bg-background-light dark:bg-background-dark p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">cottage</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-[#1b140d] dark:text-background-light text-base font-bold leading-tight">Ser casa de acogida</h2>
+<p class="text-[#9a734c] dark:text-gray-400 text-sm font-normal leading-normal">Ofrece un hogar temporal a un gato necesitado. Es una experiencia gratificante que salva vidas.</p>
+<a class="text-primary text-sm font-medium leading-normal mt-2" href="#">Conviértete en hogar</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-8 px-4 py-10">
+<div class="flex flex-col items-center text-center gap-2">
+<h2 class="text-[#1b140d] dark:text-background-light text-[32px] font-bold leading-tight tracking-[-0.015em]">Historias de Éxito</h2>
+<p class="text-[#9a734c] dark:text-gray-400 text-base font-normal leading-normal max-w-2xl">Vea cómo nuestros gatos han encontrado la felicidad en sus nuevos hogares para siempre. Estas son solo algunas de las muchas historias conmovedoras.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="A happy black cat named Oliver lounging in a sunbeam" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_OYCa-UVVzend_buchxnLUoLFybdwMzZjK07PsH3O3V2T2QRwNznSxopHEtu9-6tmP4HaFUn5P8TYmTclFr81iSrPRIR5SnFkds9yxB5qynnp3YAJh0FHbdGGWTJ2AG0YJ2grg1X8L2IiCkoGET1epZmVwEhE4ZMtTjEN_xgqVi3HE4tN9jkxOhoIL9lVljtc-sC6tzC2Fw0F6IZh6jLRIT5r2LGq1e8l_i-m1Y_CGokvHGW5wT2l2emeaAtnEYe9jW7fEiD4KzE");'></div>
+<div class="flex flex-col gap-2">
+<blockquote class="text-[#1b140d] dark:text-gray-300 text-base italic">"Adoptar a Oliver fue la mejor decisión. Ha traído tanta alegría a nuestro hogar. ¡Gracias, Katze, por completar nuestra familia!"</blockquote>
+<p class="text-[#1b140d] dark:text-background-light font-bold">— Familia de Oliver</p>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="An adorable tabby kitten, Nala, playing with a toy" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKK7JAKAiknIcxnmYPyacIVQooLKX4A8VKJww3TPiThm9iLoMFd-hSG4PO1nehdQA6SXQU7ut_Ua4pE4f9TdhZEB0ifcLubLRWYB9tYQxZrbPwloG-16qh1W9PW3eRrBo-PUBzdiJm05SPXdc_eK0Utmn1vv8_9Q_x2Wsev210HGn8rSaRGam61Hu4Tb-9AUAJA9sFL38O5PkeneCcdZKwbxIRWJdTe2jCxBTgt78v39kkcsvwg6R1zaMUH45cYzWd0YoABaNsfYs");'></div>
+<div class="flex flex-col gap-2">
+<blockquote class="text-[#1b140d] dark:text-gray-300 text-base italic">"Nala se adaptó a su nuevo hogar de inmediato. Es la gatita más dulce y juguetona. Estamos muy agradecidos por el increíble trabajo que hacen."</blockquote>
+<p class="text-[#1b140d] dark:text-background-light font-bold">— Familia de Nala</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 md:col-span-2 lg:col-span-1">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="A beautiful gray cat, Leo, cuddling with his new owner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAoDFTrp-poW-gty49PMbRW064C-liV940Eu3q0gz7dSrSHXlOOMNiL2dl76jysRC1Ur3kl8NDv_hKkxlZzmdKh3YsKWDDWyUUtcRKSLzUHgeQycqnrOJgsaM1T2PsjlnR1SnclWMygUC7jf0N3qavM3jZf8O-2bn9IkVoLhL2en_WueAm3Ds2EIhAgw5WcY-FAt0A9wbxZUYf2iWkiuUF6poJT00R7tcadxomYYjFxmq6ZV6jHdvOlgTb-vE5SrnwpUCohOuTRbz0");'></div>
+<div class="flex flex-col gap-2">
+<blockquote class="text-[#1b140d] dark:text-gray-300 text-base italic">"Desde el momento en que vimos a Leo, supimos que era para nosotros. Es un compañero increíblemente cariñoso y leal."</blockquote>
+<p class="text-[#1b140d] dark:text-background-light font-bold">— Familia de Leo</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-[#f3ede7] dark:bg-black/20 text-[#1b140d] dark:text-background-light">
+<div class="mx-auto max-w-6xl px-4 sm:px-10 py-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="md:col-span-1">
+<div class="flex items-center gap-2 mb-4">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h3 class="font-bold text-lg">Katze Comunidad Felina</h3>
+</div>
+<p class="text-sm text-[#9a734c] dark:text-gray-400">Dando a cada gato una segunda oportunidad.</p>
+</div>
+<div>
+<h4 class="font-bold mb-4">Navegación</h4>
+<ul class="space-y-2 text-sm">
+<li><a class="text-[#9a734c] dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">Adoptar</a></li>
+<li><a class="text-[#9a734c] dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">Cómo Ayudar</a></li>
+<li><a class="text-[#9a734c] dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">Sobre Nosotros</a></li>
+<li><a class="text-[#9a734c] dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">Contacto</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Contacto</h4>
+<ul class="space-y-2 text-sm">
+<li class="flex items-center gap-2 text-[#9a734c] dark:text-gray-400"><span class="material-symbols-outlined text-base">mail</span><span>info@katzefelina.org</span></li>
+<li class="flex items-center gap-2 text-[#9a734c] dark:text-gray-400"><span class="material-symbols-outlined text-base">phone</span><span>+1 (234) 567-890</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Síguenos</h4>
+<div class="flex space-x-4">
+<a class="text-[#9a734c] dark:text-gray-400 hover:text-primary dark:hover:text-primary" data-alt="Instagram link" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 012.752 2.752c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-2.752 2.752c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-2.752-2.752c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 012.752-2.752c.636-.247 1.363.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zm0 1.623c-2.403 0-2.728.01-3.688.058-1.01.047-1.604.208-2.072.395a3.272 3.272 0 00-1.848 1.848c-.187.468-.348 1.062-.395 2.072-.048.96-.058 1.284-.058 3.688s.01 2.728.058 3.688c.047 1.01.208 1.604.395 2.072a3.272 3.272 0 001.848 1.848c.468.187 1.062.348 2.072.395.96.048 1.284.058 3.688.058s2.728-.01 3.688-.058c1.01-.047 1.604-.208 2.072-.395a3.272 3.272 0 001.848-1.848c.187-.468.348-1.062.395-2.072.048-.96.058-1.284-.058-3.688s-.01-2.728-.058-3.688c-.047-1.01-.208-1.604-.395-2.072a3.272 3.272 0 00-1.848-1.848c-.468-.187-1.062-.348-2.072-.395C15.042 3.633 14.717 3.623 12.315 3.623zM12 8.118a5.525 5.525 0 100 11.05 5.525 5.525 0 000-11.05zm0 9.043a3.518 3.518 0 110-7.036 3.518 3.518 0 010 7.036zM18.865 6.472a1.49 1.49 0 10-2.98 0 1.49 1.49 0 002.98 0z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-[#9a734c] dark:text-gray-400 hover:text-primary dark:hover:text-primary" data-alt="Facebook link" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-8 border-t border-[#e7dbcf] dark:border-white/10 pt-8 text-center text-sm text-[#9a734c] dark:text-gray-400">
+<p>© 2024 Katze Comunidad Felina. Todos los derechos reservados.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

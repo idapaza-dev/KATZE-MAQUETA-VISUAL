@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Contenido - Katze Comunidad Felina</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex flex-col w-64 bg-[#111a22] p-4 text-white shrink-0">
+<div class="flex flex-col gap-4 flex-grow">
+<div class="flex items-center gap-3 p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCii8A6EhMBWrEhQSnVV7iwJGyRgZBwVcNHCrWHnnxAiWldYUYbNx3p0cWniMtIurPLYk0fjCF2RdADdql-KPRTInmQyHdiuwb0FYVJsjGymmCNdr6oMdFyG6B57LDUGtcBN06zENALJF-DtcKJV-LihkArZgb3_6b-B32g2uwcvkFMzTMzAOM4sen9pnJ5cuRxgorqSaBDcMVmTcjLWJvJsx9MhFe54283UmwSxx-OJ7FoSEmJzKW6638rirWQ8o2rSruYTaUrS-U");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Ana García</h1>
+<p class="text-[#92adc9] text-sm font-normal leading-normal">Administrador</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#233648] transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">dashboard</span>
+<p class="text-white text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-[#233648]" href="#">
+<span class="material-symbols-outlined text-white text-2xl">source_notes</span>
+<p class="text-white text-sm font-medium leading-normal">Gestión de Contenido</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#233648] transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">favorite</span>
+<p class="text-white text-sm font-medium leading-normal">Adopciones</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#233648] transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">group</span>
+<p class="text-white text-sm font-medium leading-normal">Voluntarios</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#233648] transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">volunteer_activism</span>
+<p class="text-white text-sm font-medium leading-normal">Donaciones</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#233648] transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">settings</span>
+<p class="text-white text-sm font-medium leading-normal">Ajustes</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#233648] transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">logout</span>
+<p class="text-white text-sm font-medium leading-normal">Cerrar Sesión</p>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8 overflow-y-auto">
+<div class="max-w-7xl mx-auto">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between items-center gap-3 mb-6">
+<h1 class="text-gray-800 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Gestión de Contenido</h1>
+</div>
+<!-- Tabs -->
+<div class="pb-3 mb-6">
+<div class="flex border-b border-[#324d67] gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary pb-[13px] pt-4" href="#">
+<p class="text-primary text-sm font-bold leading-normal tracking-[0.015em]">Historias de Éxito</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#92adc9] pb-[13px] pt-4" href="#">
+<p class="text-[#92adc9] text-sm font-bold leading-normal tracking-[0.015em]">Noticias y Eventos</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#92adc9] pb-[13px] pt-4" href="#">
+<p class="text-[#92adc9] text-sm font-bold leading-normal tracking-[0.015em]">Página Principal</p>
+</a>
+</div>
+</div>
+<!-- ToolBar -->
+<div class="flex justify-between items-center gap-2 px-4 py-3 mb-6 bg-[#192633] rounded-xl">
+<div class="flex gap-2">
+<button class="p-2 text-white/70 hover:text-white rounded-lg hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="p-2 text-white/70 hover:text-white rounded-lg hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 bg-primary text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-4 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-xl">add_circle</span>
+<span class="truncate">Añadir Nueva Historia</span>
+</button>
+</div>
+<!-- Table -->
+<div class="px-4 py-3">
+<div class="flex overflow-hidden rounded-xl border border-[#324d67] bg-[#111a22]">
+<table class="w-full">
+<thead>
+<tr class="bg-[#192633]">
+<th class="px-4 py-3 text-left text-white w-2/5 text-sm font-medium leading-normal">Título</th>
+<th class="px-4 py-3 text-left text-white w-1/4 text-sm font-medium leading-normal">Fecha de Publicación</th>
+<th class="px-4 py-3 text-left text-white w-1/5 text-sm font-medium leading-normal">Estado</th>
+<th class="px-4 py-3 text-left text-white w-1/5 text-sm font-medium leading-normal">Acciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-t border-t-[#324d67]">
+<td class="h-[72px] px-4 py-2 text-white text-sm font-normal leading-normal">La nueva vida de Mochi</td>
+<td class="h-[72px] px-4 py-2 text-[#92adc9] text-sm font-normal leading-normal">15 Oct, 2023</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-green-500"></div>
+<span class="text-green-400">Publicado</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex gap-2 text-[#92adc9]">
+<button class="hover:text-primary transition-colors">Editar</button>
+<span>|</span>
+<button class="hover:text-red-500 transition-colors">Eliminar</button>
+</div>
+</td>
+</tr>
+<tr class="border-t border-t-[#324d67]">
+<td class="h-[72px] px-4 py-2 text-white text-sm font-normal leading-normal">El viaje de Simba a su hogar</td>
+<td class="h-[72px] px-4 py-2 text-[#92adc9] text-sm font-normal leading-normal">02 Sep, 2023</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-green-500"></div>
+<span class="text-green-400">Publicado</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex gap-2 text-[#92adc9]">
+<button class="hover:text-primary transition-colors">Editar</button>
+<span>|</span>
+<button class="hover:text-red-500 transition-colors">Eliminar</button>
+</div>
+</td>
+</tr>
+<tr class="border-t border-t-[#324d67]">
+<td class="h-[72px] px-4 py-2 text-white text-sm font-normal leading-normal">Luna encuentra su familia</td>
+<td class="h-[72px] px-4 py-2 text-[#92adc9] text-sm font-normal leading-normal">28 Ago, 2023</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-green-500"></div>
+<span class="text-green-400">Publicado</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex gap-2 text-[#92adc9]">
+<button class="hover:text-primary transition-colors">Editar</button>
+<span>|</span>
+<button class="hover:text-red-500 transition-colors">Eliminar</button>
+</div>
+</td>
+</tr>
+<tr class="border-t border-t-[#324d67]">
+<td class="h-[72px] px-4 py-2 text-white text-sm font-normal leading-normal">Aventuras de Oreo el explorador</td>
+<td class="h-[72px] px-4 py-2 text-[#92adc9] text-sm font-normal leading-normal">12 Jul, 2023</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-yellow-500"></div>
+<span class="text-yellow-400">Borrador</span>
+</div>
+</td>
+<td class="h-[72px] px-4 py-2 text-sm font-normal leading-normal">
+<div class="flex gap-2 text-[#92adc9]">
+<button class="hover:text-primary transition-colors">Editar</button>
+<span>|</span>
+<button class="hover:text-red-500 transition-colors">Eliminar</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

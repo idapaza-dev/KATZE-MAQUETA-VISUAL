@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Katze Comunidad Felina - Gestión de Eventos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "text-light": "#1b140d",
+                        "text-dark": "#f3ede7",
+                        "subtle-light": "#9a734c",
+                        "subtle-dark": "#9a734c",
+                        "surface-light": "#f3ede7",
+                        "surface-dark": "#2a221a",
+                        "success": "#28A745",
+                        "danger": "#DC3545",
+                        "neutral": "#6C757D"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: inherit;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex-shrink-0 w-64 bg-background-light dark:bg-background-dark border-r border-surface-light dark:border-surface-dark hidden lg:flex">
+<div class="flex h-full min-h-[700px] flex-col justify-between p-4 w-full">
+<div class="flex flex-col gap-4">
+<div class="flex gap-3 items-center px-3 py-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Logo de Katze Comunidad Felina" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCVcEUEIXPq_ozVvUIUdhu797lzogVBM7xBywxD4JmIB1iLttcRKppWUnaoXP5nq4ZaB8-jcruvZfnRGLZG2GlN-kZ2pdf9xCnIuVanpDW-JqBDA1xxe27L9NGaoNaf7uGe61238JElPs0acn-mVb66mfAA2iT8DIueRtjHqTrY3oCqzHC7XB58suEWzWZGvZ-CBpoA2sjriLC5PW71yAUbdHy4wGApwibVf0ikxQIT0k5u_78vWsKBXXJXPBRiw95ZH-al6hISN_I");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-light dark:text-text-dark text-base font-bold leading-normal">Katze</h1>
+<p class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal">Comunidad Felina</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl">grid_view</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl">pets</span>
+<p class="text-sm font-medium leading-normal">Gestión de Gatos</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+<p class="text-sm font-medium leading-normal">Adopciones</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark font-bold" href="#">
+<span class="material-symbols-outlined text-2xl fill">event</span>
+<p class="text-sm font-medium leading-normal">Gestión de Eventos</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl">volunteer_activism</span>
+<p class="text-sm font-medium leading-normal">Donaciones</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<a class="flex items-center gap-3 px-3 py-2 text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark rounded-lg" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<p class="text-sm font-medium leading-normal">Ajustes</p>
+</a>
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-text-light text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Cerrar Sesión</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-4 sm:p-6 md:p-8">
+<div class="flex flex-col max-w-7xl mx-auto">
+<!-- PageHeading -->
+<header class="flex flex-wrap justify-between gap-4 py-4 border-b border-surface-light dark:border-surface-dark">
+<div class="flex flex-col gap-2">
+<h1 class="text-text-light dark:text-text-dark text-3xl font-black tracking-tight">Panel de Administración - Gestión de Eventos</h1>
+<p class="text-subtle-light dark:text-subtle-dark text-base font-normal leading-normal">Añade, edita y gestiona todos los eventos de la comunidad.</p>
+</div>
+</header>
+<!-- Toolbar and Filters -->
+<div class="flex flex-col md:flex-row gap-4 justify-between items-center py-6">
+<!-- SearchBar -->
+<div class="w-full md:w-auto md:flex-1 md:max-w-md">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-subtle-light dark:text-subtle-dark flex bg-surface-light dark:bg-surface-dark items-center justify-center pl-4 rounded-l-xl">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary focus:ring-opacity-50 border-none bg-surface-light dark:bg-surface-dark h-full placeholder:text-subtle-light dark:placeholder:text-subtle-dark px-4 pl-2 text-base font-normal leading-normal" placeholder="Buscar eventos por título..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-2 w-full md:w-auto">
+<!-- Chips -->
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-surface-light dark:bg-surface-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Estado: Todos</p>
+<span class="material-symbols-outlined text-xl text-subtle-light dark:text-subtle-dark">expand_more</span>
+</button>
+<!-- ToolBar Button -->
+<button class="flex max-w-[480px] w-full md:w-auto cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-primary text-text-light gap-2 text-sm font-bold leading-normal tracking-[0.015em] px-4">
+<span class="material-symbols-outlined text-xl fill">add_circle</span>
+<span class="truncate">Añadir Nuevo Evento</span>
+</button>
+</div>
+</div>
+<!-- Events Table -->
+<div class="bg-background-light dark:bg-surface-dark/30 rounded-xl overflow-hidden border border-surface-light dark:border-surface-dark">
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-light dark:bg-surface-dark">
+<tr>
+<th class="p-4 text-sm font-bold text-text-light dark:text-text-dark uppercase tracking-wider">Título del Evento</th>
+<th class="p-4 text-sm font-bold text-text-light dark:text-text-dark uppercase tracking-wider">Fecha y Hora</th>
+<th class="p-4 text-sm font-bold text-text-light dark:text-text-dark uppercase tracking-wider">Lugar</th>
+<th class="p-4 text-sm font-bold text-text-light dark:text-text-dark uppercase tracking-wider">Estado</th>
+<th class="p-4 text-sm font-bold text-text-light dark:text-text-dark uppercase tracking-wider text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-light dark:divide-surface-dark">
+<!-- Table Row 1 -->
+<tr>
+<td class="p-4 text-sm font-medium text-text-light dark:text-text-dark whitespace-nowrap">Jornada de Adopción de Gatitos</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">15 Oct, 2024 - 10:00 AM</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">Parque Central "La Esperanza"</td>
+<td class="p-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-success/20 text-success">Próximo</span>
+</td>
+<td class="p-4 text-right whitespace-nowrap">
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary rounded-full hover:bg-primary/10"><span class="material-symbols-outlined text-xl">edit</span></button>
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-danger dark:hover:text-danger rounded-full hover:bg-danger/10"><span class="material-symbols-outlined text-xl">delete</span></button>
+</td>
+</tr>
+<!-- Table Row 2 -->
+<tr>
+<td class="p-4 text-sm font-medium text-text-light dark:text-text-dark whitespace-nowrap">Charla sobre Cuidados Felinos</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">05 Sep, 2024 - 07:00 PM</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">Online (Zoom)</td>
+<td class="p-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-neutral/20 text-neutral">Pasado</span>
+</td>
+<td class="p-4 text-right whitespace-nowrap">
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary rounded-full hover:bg-primary/10"><span class="material-symbols-outlined text-xl">edit</span></button>
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-danger dark:hover:text-danger rounded-full hover:bg-danger/10"><span class="material-symbols-outlined text-xl">delete</span></button>
+</td>
+</tr>
+<!-- Table Row 3 -->
+<tr>
+<td class="p-4 text-sm font-medium text-text-light dark:text-text-dark whitespace-nowrap">Taller de Esterilización Gratuita</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">28 Nov, 2024 - 09:00 AM</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">Centro Comunitario del Sur</td>
+<td class="p-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-success/20 text-success">Próximo</span>
+</td>
+<td class="p-4 text-right whitespace-nowrap">
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary rounded-full hover:bg-primary/10"><span class="material-symbols-outlined text-xl">edit</span></button>
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-danger dark:hover:text-danger rounded-full hover:bg-danger/10"><span class="material-symbols-outlined text-xl">delete</span></button>
+</td>
+</tr>
+<!-- Table Row 4 -->
+<tr>
+<td class="p-4 text-sm font-medium text-text-light dark:text-text-dark whitespace-nowrap">Recaudación de Fondos Anual</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">15 Ago, 2024 - 08:00 PM</td>
+<td class="p-4 text-sm text-subtle-light dark:text-subtle-dark whitespace-nowrap">Salón de Eventos "El Gato Feliz"</td>
+<td class="p-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-neutral/20 text-neutral">Pasado</span>
+</td>
+<td class="p-4 text-right whitespace-nowrap">
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary rounded-full hover:bg-primary/10"><span class="material-symbols-outlined text-xl">edit</span></button>
+<button class="p-2 text-subtle-light dark:text-subtle-dark hover:text-danger dark:hover:text-danger rounded-full hover:bg-danger/10"><span class="material-symbols-outlined text-xl">delete</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-between p-4 border-t border-surface-light dark:border-surface-dark">
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Mostrando 1-4 de 20 eventos</p>
+<div class="flex gap-2">
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark hover:bg-primary/20">
+<span class="material-symbols-outlined text-xl">chevron_left</span>
+</button>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-primary text-text-light">1</button>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark hover:bg-primary/20">2</button>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark hover:bg-primary/20">3</button>
+<button class="flex items-center justify-center h-8 w-8 rounded-lg bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark hover:bg-primary/20">
+<span class="material-symbols-outlined text-xl">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

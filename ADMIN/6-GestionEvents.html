@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Katze Admin Panel - Gestión de Eventos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ee8c2b",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex min-h-screen w-full">
+<aside class="flex w-64 flex-col border-r border-primary/20 bg-background-light p-4 dark:bg-background-dark dark:border-primary/30">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Katze Comunidad Felina logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAe-qSBksed0HHrJSIvCwSuik4CFGr8FRIhVErFW1M3fZvWdzsiCesfrX_ZgLqHB8yDCgZ1AWC6mWPQ9-GSzda7SS83lZJft3rDjFBjST90WS0spj7Efn374dBPqtRT6y5bdw9WyiF9nIcSS1t3_PYQJ00IH3LOtCkxOsaQSCN6Ru6TaE6GxxIwZnqPbgj8tFKZ_a_W3gTrGyCsSAallVwwnvxAKnCtqfgIBWvJyZs3kjoHbiqG1YlsNT85iVIyLIsRa6W6jbm3c38");'></div>
+<div class="flex flex-col">
+<h1 class="text-primary text-base font-bold leading-normal">Katze Admin</h1>
+<p class="text-primary/70 text-sm font-normal leading-normal">Comunidad Felina</p>
+</div>
+</div>
+<nav class="mt-4 flex flex-col gap-2">
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-black/70 hover:bg-primary/10 dark:text-white/70 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-2xl">
+              pets
+            </span>
+<span class="text-sm font-medium leading-normal">Gestión de Animales</span>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-black/70 hover:bg-primary/10 dark:text-white/70 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-2xl">
+              description
+            </span>
+<span class="text-sm font-medium leading-normal">Solicitudes de Adopción</span>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-black/70 hover:bg-primary/10 dark:text-white/70 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-2xl">
+              article
+            </span>
+<span class="text-sm font-medium leading-normal">Gestión de Contenido</span>
+</a>
+<a class="flex items-center gap-3 rounded-lg bg-primary/20 px-3 py-2 text-primary dark:bg-primary/30" href="#">
+<span class="material-symbols-outlined text-2xl">
+              event
+            </span>
+<span class="text-sm font-medium leading-normal">Gestión de Eventos</span>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-black/70 hover:bg-primary/10 dark:text-white/70 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-2xl">
+              settings
+            </span>
+<span class="text-sm font-medium leading-normal">Configuración</span>
+</a>
+</nav>
+</div>
+<div class="mt-auto flex flex-col gap-1">
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-black/70 hover:bg-primary/10 dark:text-white/70 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-2xl">
+            logout
+          </span>
+<p class="text-sm font-medium leading-normal">Cerrar Sesión</p>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-6 lg:p-8">
+<div class="mx-auto flex w-full max-w-7xl flex-col gap-6">
+<header class="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
+<div class="flex flex-col gap-1">
+<h1 class="text-3xl font-bold tracking-tight text-black dark:text-white">Gestión de Eventos</h1>
+<p class="text-black/60 dark:text-white/60">Crea, edita y elimina eventos de la comunidad.</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white shadow-sm transition-colors hover:bg-primary/80">
+<span class="material-symbols-outlined">
+              add
+            </span>
+<span class="truncate">Añadir Nuevo Evento</span>
+</button>
+</header>
+<div class="flex flex-col gap-4">
+<div class="w-full max-w-lg">
+<label class="flex flex-col h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="flex items-center justify-center rounded-l-lg border border-primary/20 border-r-0 bg-background-light pl-4 text-black/60 dark:border-primary/30 dark:bg-background-dark dark:text-white/60">
+<span class="material-symbols-outlined">
+                    search
+                  </span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg border border-primary/20 border-l-0 bg-background-light px-4 text-sm text-black placeholder:text-black/50 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-primary/30 dark:bg-background-dark dark:text-white dark:placeholder:text-white/50" placeholder="Buscar por título, lugar..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary/20 px-3 text-sm font-medium text-primary dark:bg-primary/30">
+<span class="material-symbols-outlined text-base">
+                list
+              </span>
+              Todos
+            </button>
+<button class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary/10 px-3 text-sm font-medium text-black/80 hover:bg-primary/20 dark:bg-primary/20 dark:text-white/80 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined text-base">
+                calendar_today
+              </span>
+              Próximos
+            </button>
+<button class="flex h-8 shrink-0 cursor-pointer items-center justify-center gap-x-2 rounded-full bg-primary/10 px-3 text-sm font-medium text-black/80 hover:bg-primary/20 dark:bg-primary/20 dark:text-white/80 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined text-base">
+                history
+              </span>
+              Pasados
+            </button>
+</div>
+</div>
+<div class="@container">
+<div class="overflow-hidden rounded-xl border border-primary/20 bg-background-light dark:border-primary/30 dark:bg-background-dark">
+<table class="w-full">
+<thead class="bg-primary/10 dark:bg-primary/20">
+<tr>
+<th class="px-4 py-3 text-left text-sm font-medium text-black/80 w-16 dark:text-white/80"></th>
+<th class="px-4 py-3 text-left text-sm font-medium text-black/80 dark:text-white/80">Título del Evento</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-black/80 dark:text-white/80">Fecha y Hora</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-black/80 dark:text-white/80">Lugar</th>
+<th class="px-4 py-3 text-left text-sm font-medium text-black/80 dark:text-white/80">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-primary/20 dark:divide-primary/30">
+<tr>
+<td class="h-20 px-4 py-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" data-alt="Feria de Adopción Felina" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjYOLLQyBjgjnl38HITahuUZCjhj9Za3w4G2q8xUzN19JNm4biLeI3Nho-YpP7Jf5RN5oHs6bq7HQ1Kh6hMYc3zWEgPbcvriFnXvrTRkPZv5SvAly4UbHdZmWMX18t8GA1oHFCehN4-hVpekxIW4AMpNPSa-iWEecsVfIMxk5ssPnhnXYCeFH1pUDe2jf-8NE-lq4Gm-WbcLJgbW4oIuEWVkiDqEj3hqttZtpljFusyIRFJsxBVlJwApW5F-k3uzZpJw4Qr-IlFPM");'></div>
+</td>
+<td class="h-20 px-4 py-2 text-sm font-medium text-black dark:text-white">Feria de Adopción Felina</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">25 Dic 2024, 10:00 AM</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">Parque Central</td>
+<td class="h-20 px-4 py-2">
+<div class="flex items-center gap-4">
+<button class="text-sm font-medium text-primary hover:underline">Editar</button>
+<button class="text-sm font-medium text-red-500 hover:underline">Eliminar</button>
+</div>
+</td>
+</tr>
+<tr>
+<td class="h-20 px-4 py-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" data-alt="Campaña de Esterilización" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOZ0o6aDjMnQretTVmqibQWBrx45d8uK_GGET7nGTAVYcPGljGp4vV9G9a6PMFI8eoNUtVnS6VFkrrC9feIhe7sTnUKCpQn8RDC0pY6inFkzxyroN-N4XzYNcT4xcMgFy9eCNXeuNBlAv-JU3f1WuqggTYnproiJ2VhXjAvhqv2S18GDFyP9G3QaqxUTWfKXYq5cs_DAP6CZygATqCiigG97j3S9Pl4GgbbtobF8QLcjqfgcHUZL_d53zPJjRAA7pWq7T1m9DrJ-I");'></div>
+</td>
+<td class="h-20 px-4 py-2 text-sm font-medium text-black dark:text-white">Campaña de Esterilización</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">15 Ene 2025, 09:00 AM</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">Clínica Veterinaria Amigo Fiel</td>
+<td class="h-20 px-4 py-2">
+<div class="flex items-center gap-4">
+<button class="text-sm font-medium text-primary hover:underline">Editar</button>
+<button class="text-sm font-medium text-red-500 hover:underline">Eliminar</button>
+</div>
+</td>
+</tr>
+<tr>
+<td class="h-20 px-4 py-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" data-alt="Charla sobre Tenencia Responsable" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAWZALLULFjqrv1Ryse33ApwbIQnqdrreBCvOXNQSVeniVvYa7TVHwg_jdiTOtu50AT6Y0Jf8sMG1N1JASDfexIrWuvzT1o6Zt4UmHq4LK_ytyYkTg3qMv9hriYTGq5441Utxqf5iQTwvV_yaUKN5DzZm7Knsr8uY2CNnyvdJa6Buad6_JelkqXRiQu5L0345MCWYGVMPrOEq8VVDadJewZK27cAHtrNtkc5Vi4KepRiewtvpSZ7uCyzJEzzU6TwDLkvO12JIWqETA");'></div>
+</td>
+<td class="h-20 px-4 py-2 text-sm font-medium text-black dark:text-white">Charla sobre Tenencia Responsable</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">01 Feb 2025, 06:00 PM</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">Online (Zoom)</td>
+<td class="h-20 px-4 py-2">
+<div class="flex items-center gap-4">
+<button class="text-sm font-medium text-primary hover:underline">Editar</button>
+<button class="text-sm font-medium text-red-500 hover:underline">Eliminar</button>
+</div>
+</td>
+</tr>
+<tr>
+<td class="h-20 px-4 py-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-10" data-alt="Recaudación de Fondos" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABBWHPCAJ52KwLyGo2tpPvKeg4DTEOjm6Uhn6Le7vrdC0Sh6tA-LjY1IkHjvod7KPexoxSRgw_gUIFaezhD8-TN4xCTo_bY9wWGqbfWzpEATBiuJ8K4JcyckG2mNQJkFGwi_MvAjRq6apau3o7kYA8Pb27t_CXM4ujFOaLtSWsfDvV7lyw3KISj5X1NvzEc-5DEi5fVdcWMnfLKs7UEPXhfhoedFh9zYtN4MUcuaDoBPnSSoHn5TURLeq7NiRKdAQWB29MGevglWE");'></div>
+</td>
+<td class="h-20 px-4 py-2 text-sm font-medium text-black dark:text-white">Recaudación de Fondos</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">10 Feb 2025, 12:00 PM</td>
+<td class="h-20 px-4 py-2 text-sm text-black/70 dark:text-white/70">Plaza Mayor</td>
+<td class="h-20 px-4 py-2">
+<div class="flex items-center gap-4">
+<button class="text-sm font-medium text-primary hover:underline">Editar</button>
+<button class="text-sm font-medium text-red-500 hover:underline">Eliminar</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Milo - Katze Comunidad Felina</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ee8c2b",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+            "text-light": "#1b140d",
+            "text-dark": "#f8f7f6",
+            "text-muted-light": "#9a734c",
+            "text-muted-dark": "#a19991",
+            "card-light": "#ffffff",
+            "card-dark": "#2a2218",
+            "border-light": "#f3ede7",
+            "border-dark": "#3c3227",
+            "chip-light": "#f3ede7",
+            "chip-dark": "#3c3227"
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-between whitespace-nowrap h-16">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">Katze Comunidad Felina</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end items-center gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Inicio</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Gatos en Adopción</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Nosotros</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Donar</a>
+</nav>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">
+<span class="truncate">Contacto</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="layout-container flex h-full grow flex-col">
+<div class="container mx-auto px-4 py-8 md:py-12">
+<div class="layout-content-container flex flex-col max-w-4xl mx-auto">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 px-4 pb-6">
+<a class="text-text-muted-light dark:text-text-muted-dark hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Inicio</a>
+<span class="text-text-muted-light dark:text-text-muted-dark text-sm font-medium leading-normal">/</span>
+<a class="text-text-muted-light dark:text-text-muted-dark hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Gatos en Adopción</a>
+<span class="text-text-muted-light dark:text-text-muted-dark text-sm font-medium leading-normal">/</span>
+<span class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Milo</span>
+</div>
+<!-- Carousel -->
+<div class="w-full mb-8">
+<div class="flex overflow-x-auto snap-x snap-mandatory [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden rounded-xl">
+<div class="flex items-stretch gap-3">
+<div class="flex h-full flex-1 flex-col rounded-lg min-w-[90vw] md:min-w-[700px] snap-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl" data-alt="Milo, un gato atigrado, tomando el sol en una ventana." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwibrOKXRD6WePUvZOSSY70rKhObIAzJ64kSy57QY2wMe5gcoOpQAo_Crus2-5bnNIY4w9I0u_ggtNDTg49m4ikVoXBhTXLd5N3igY5DOhnC71T_zf_2Imnk4G0cWFI3uBjFonVkSn152fEI7kV04kemsKpQl_Dzbgp2jaqAN5plVVQBF7thV4ZiEPjJMQJmwfu46mwNDkqRWM_9JqZhwR4vQr6l3I8vPnjieJnVa_HI5QOpRsgKYOJnn5-NdmC7xYDivKgcR2xN0');"></div>
+</div>
+<div class="flex h-full flex-1 flex-col rounded-lg min-w-[90vw] md:min-w-[700px] snap-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl" data-alt="Milo jugando con un juguete de plumas." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbPXcgpz3FTQmjaam-xv5AGyDfjQgcLkPUuWftxlBj1qp5rOeKIU5FNuyUR8IYPEGFvTH7oct0yhOO3McMMaDP6R3fFhPVY1dHuvK-uWxeEJS0sCZryLTrJCgLCRS6GzNMjnh9WyiXuNIKuVgU--wU_H1ETA8s1ur_C5MmfG-67kKZW_q1LvFnrtk8IN5j4u_6CX9KK_ijhB5CF1M4TZl4Qpl_rUjbbA6QLpljrp2Wf0AiDr4DDW5Nq3BnVvZePJ6jq1xoQGhWBJU');"></div>
+</div>
+<div class="flex h-full flex-1 flex-col rounded-lg min-w-[90vw] md:min-w-[700px] snap-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl" data-alt="Un primer plano de la cara curiosa de Milo." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYq6zQeODfmSxjU5lZv5qlr6eHZcGx1DgoWbGtpMPML0ROmsE113dX_8qZbZEfrf0UriYHggrlKmfKbDA_WisJ5iR_GAGX93O3M5VYrcOaur56RaLaJE3dc2n_ublUOz6a9B6Rbe-ePO529U_j-0nS-Opd7LOBpcgUMc_KWLcJG9q7KnIEN8BEOKz0tx1vGQyRzSdEPa170jiY18kkwb13kyjl5aJp5eqm-ux5V1CyjiqgDX0-Hypom7KuVo8-CZED6RPlyyQsYcc');"></div>
+</div>
+<div class="flex h-full flex-1 flex-col rounded-lg min-w-[90vw] md:min-w-[700px] snap-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl" data-alt="Milo acurrucado y durmiendo en una manta suave." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBMO1a16gM7WYuHVahi7S-nmWXhz1tdKHg9IvxuYuN64gj9s-ueSj8tUaDFs2uwbkK6gblEN_XaK24j2X4wWCE7-kHpsFn0xPWf6HDDDBGMR-A60PUqsBgKoViuHCjJuLYWTgYDxY64PsS9ulwqkqfNZomlXt0Z9fAfxKk5nQ6_l2_LG_43olUcWfclF9shQuSRkiEpqlivj9F2z8j7801oF7FZKx9dTfBGxN9waHR7ph6B-92iVwUNwC-2cwBfOV6GxdwJkeYeULU');"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Page Heading and CTA -->
+<div class="flex flex-wrap justify-between items-start gap-6 px-4 mb-4">
+<div class="flex min-w-72 flex-col gap-1">
+<h1 class="text-text-light dark:text-text-dark text-5xl font-black leading-tight tracking-[-0.033em]">Milo</h1>
+<p class="text-primary text-base font-medium leading-normal">Disponible para adopción</p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<button class="flex w-full sm:w-auto min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-text-light text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">
+<span class="truncate">Adoptar a Milo</span>
+</button>
+</div>
+</div>
+<!-- Chips -->
+<div class="flex gap-2 p-3 flex-wrap pr-4 mb-6">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Edad: 2 años</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Género: Macho</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Raza: Atigrado doméstico</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-chip-light dark:bg-chip-dark px-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Tamaño: Mediano</p>
+</div>
+</div>
+<!-- Description Sections -->
+<div class="flex flex-col gap-8 px-4">
+<!-- Conóceme -->
+<div class="flex flex-col gap-3">
+<h3 class="text-2xl font-bold tracking-tight text-text-light dark:text-text-dark">¡Hola, soy Milo!</h3>
+<p class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-relaxed">
+                Mi nombre es Milo y soy un explorador de corazón. Me encanta encontrar el rayo de sol más cálido de la casa para una siesta perfecta. Soy juguetón, curioso y un poco travieso, especialmente cuando hay plumas involucradas. Aunque al principio puedo ser un poco tímido, una vez que entro en confianza, soy el compañero más leal y cariñoso que puedas imaginar. ¡Mis ronroneos son legendarios!
+              </p>
+</div>
+<!-- Mi Historia -->
+<div class="flex flex-col gap-3">
+<h3 class="text-2xl font-bold tracking-tight text-text-light dark:text-text-dark">Mi Historia</h3>
+<p class="text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-relaxed">
+                Fui encontrado vagando solo en un barrio tranquilo, buscando un poco de comida y refugio. Por suerte, una amable persona me llevó a Katze, donde he estado recibiendo mucho amor y cuidados. Ahora estoy listo para mi próximo capítulo y sueño con encontrar un hogar para siempre donde pueda compartir todo mi cariño.
+              </p>
+</div>
+<!-- Salud y Cuidados -->
+<div class="flex flex-col gap-3">
+<h3 class="text-2xl font-bold tracking-tight text-text-light dark:text-text-dark">Salud y Cuidados</h3>
+<ul class="list-disc list-inside text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-relaxed space-y-2">
+<li><span class="font-semibold text-text-light dark:text-text-dark">Vacunas:</span> Al día.</li>
+<li><span class="font-semibold text-text-light dark:text-text-dark">Esterilización:</span> Sí, estoy esterilizado.</li>
+<li><span class="font-semibold text-text-light dark:text-text-dark">Desparasitación:</span> Completa (interna y externa).</li>
+<li><span class="font-semibold text-text-light dark:text-text-dark">Necesidades especiales:</span> Ninguna, ¡soy un gato sano y feliz!</li>
+</ul>
+</div>
+<!-- El Hogar Ideal para Mí -->
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-primary/10 dark:bg-primary/20 border border-primary/20 dark:border-primary/30">
+<h3 class="text-2xl font-bold tracking-tight text-text-light dark:text-text-dark">El Hogar Ideal Para Mí</h3>
+<ul class="list-none text-text-muted-light dark:text-text-muted-dark text-base font-normal leading-relaxed space-y-2">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span><span>Un hogar tranquilo donde pueda ser el rey de la casa, preferiblemente como gato único.</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span><span>Me llevo bien con niños mayores y respetuosos que entiendan mi necesidad de espacio al principio.</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span><span>Una ventana soleada es imprescindible para mis siestas diarias.</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary mt-1">check_circle</span><span>No tengo experiencia con perros, por lo que un hogar sin ellos sería lo mejor para mí.</span></li>
+</ul>
+</div>
+<!-- Social Sharing -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 py-8 border-t border-border-light dark:border-border-dark mt-4">
+<p class="text-sm font-medium text-text-light dark:text-text-dark">¿Crees que Milo es adorable? ¡Ayúdalo a encontrar un hogar!</p>
+<div class="flex items-center gap-3">
+<a class="flex items-center justify-center size-10 rounded-full bg-chip-light dark:bg-chip-dark text-text-muted-light dark:text-text-muted-dark hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined !text-xl" data-icon="facebook"></span>
+</a>
+<a class="flex items-center justify-center size-10 rounded-full bg-chip-light dark:bg-chip-dark text-text-muted-light dark:text-text-muted-dark hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined !text-xl" data-icon="share"></span>
+</a>
+<a class="flex items-center justify-center size-10 rounded-full bg-chip-light dark:bg-chip-dark text-text-muted-light dark:text-text-muted-dark hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined !text-xl" data-icon="photo_camera"></span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

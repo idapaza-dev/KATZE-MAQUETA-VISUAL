@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Adopta un Amigo Felino - Katze comunidad felina</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ee8c2b",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#333333] dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="flex w-full items-center justify-center border-b border-solid border-primary/20 bg-background-light dark:bg-background-dark/80 dark:border-primary/30 sticky top-0 z-50 backdrop-blur-sm">
+<div class="flex w-full max-w-6xl items-center justify-between whitespace-nowrap px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-4 text-gray-800 dark:text-gray-100">
+<div class="h-8 w-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"></path>
+</g>
+<defs>
+<clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight">Katze comunidad felina</h2>
+</div>
+<nav class="hidden md:flex flex-1 items-center justify-end gap-8">
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Inicio</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Quiénes somos</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Donar</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Contacto</a>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">
+<span class="truncate">Adoptar</span>
+</button>
+</nav>
+<button class="md:hidden p-2 rounded-md hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8 sm:py-12">
+<div class="flex w-full max-w-6xl flex-col px-4 sm:px-6 lg:px-8">
+<!-- PageHeading -->
+<div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+<div class="flex flex-col gap-2">
+<p class="text-4xl sm:text-5xl font-black tracking-tighter text-gray-800 dark:text-white">Adopta un Amigo Felino</p>
+<p class="text-base font-normal text-gray-500 dark:text-gray-400">Encuentra a tu compañero perfecto. Explora nuestros gatos disponibles y dales una segunda oportunidad.</p>
+</div>
+</div>
+<!-- Filter Container -->
+<div class="flex flex-col md:flex-row gap-4 mb-8">
+<!-- SearchBar -->
+<div class="flex-grow">
+<label class="flex flex-col h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-[#f3ede7] dark:bg-background-dark/60">
+<div class="flex items-center justify-center pl-4 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-gray-800 dark:text-gray-200 focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-gray-500 dark:placeholder:text-gray-400 pl-2 text-base font-normal" placeholder="Buscar por nombre..." value=""/>
+</div>
+</label>
+</div>
+<!-- Chips -->
+<div class="flex items-center gap-2 flex-wrap">
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-[#f3ede7] dark:bg-background-dark/60 pl-4 pr-2 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">Edad</p>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">expand_more</span>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-[#f3ede7] dark:bg-background-dark/60 pl-4 pr-2 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">Género</p>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">expand_more</span>
+</button>
+<button class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-[#f3ede7] dark:bg-background-dark/60 pl-4 pr-2 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">Necesidades Especiales</p>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">expand_more</span>
+</button>
+<button class="h-12 shrink-0 items-center justify-center rounded-xl bg-primary/20 text-primary px-4 hover:bg-primary/30 dark:bg-primary/30 dark:text-primary dark:hover:bg-primary/40 transition-colors">
+<p class="text-sm font-medium">Limpiar</p>
+</button>
+</div>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Un gato atigrado naranja y blanco llamado Milo mirando con curiosidad." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBcSULDp4mruahFsXt31eKW5HTLPko7-cw250Amzlgm6UjmN-jE4iVdFMSfTNdgx5Ezuq0vRU6ABF41YSlkuQGF4oconKvQ7Hwore8AGjkOrsgDicZyf3HUX9qpatE9YdGy9AQ6EcNfNHsCxMy5sxRTpvR672mmqoq96XZb6ZuyBOC1GkWlYqOeIhkhqRnnseJCMOc2i6AuPp5c4APaY_ixtvYWWiAoeY3dcWgUBDb0SQMvCE7Y86-vueOUVvmv5zgnIc-CZ3SSeMk");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Milo</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Joven, Macho</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">Un explorador juguetón y cariñoso que ama las siestas al sol.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Una gatita siamesa de ojos azules llamada Luna." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMAIurdt9LcIxzfI2qnBZNlZhjpr-twn2BH831UAMVwMaKd_ToWGuYhDsSw2jW_InYEhFhRvrUQhpcBUCq747_gVn0DIPX3LodcRESVtIfzs9P1NsMyUeFkGhd3QgGl0ZyJ3YX_FUS038ZRlUpnMlkuML6Ht7Vi8WICmI1m3-WFdSgC_Q6lS3bASFxm_fhcKjNW8KWTF2_nsjs78exo8kHOrqGB9BNgqhuoFZrsG5ksK9LJFlH3QTZJcqhw8LMQ4QQA8-xMPwCec0");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Luna</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Cachorro, Hembra</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">Una dulce bolita de pelo en busca de mimos y juegos interminables.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Un gato grande y esponjoso de pelaje largo, Simba." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCI825SrAVzlfY_-lJa40B6FCd42YnnItH5uZeHURYb721-RcZf4PPXuUe2uDgx8qaZzYwXe0YpyrVF8O7J6iZC8U6n9nvGwOxd-HSt0O9zKCzSR_wSba0-oy2IzcH9C-spdA5Ky_WFF6e3g6j1J_nQh6_gk2gdQsKM3g9Dw6k1UIgJjLasKCu1nGf0dFBCf9uzTIKs6X0LuKLIMdbKMuZMtHaZAhQr-SkmfqMejf_8BSN5_hNzY-n3c1f676-8o0qm89NtorBlgFw");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Simba</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Adulto, Macho</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">El rey de la casa, tranquilo y majestuoso. Ideal para un hogar sereno.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Una elegante gata tricolor llamada Nala." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMV6nVf1pWYQAgnCQ7EuQNCVRQ5T6I-Q2BfFnIKGxz3ggflvbJ-EWEBsjn5W-ObLNDPQXX_23yVm4h07hPvEoxh1Uw69kb-UMlDdbJHThA3EHLgvDYj_zqcChBHGI9Wov5XDlm1G2aBIEqX1eFXOtCCeCVAtTiSnnLRhJY-ThA2UAvuEOMzUazq7OEKjQ2LafiVf12K5oqeSb3tyShASmoZb8NO4DFhNBtxjsK_07mWpzrkRoz-i6M2M6vc1XvCowE9vun6lGccQM");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Nala</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Adulto, Hembra</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">Una compañera leal y muy inteligente, siempre lista para una caricia.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Un gato gris mayor con ojos sabios llamado Leo." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLFQsMRUmmHpSH3n9e2sY-ANNr6lAuCnrREd3GnJTAIWrsRw6NF_9iH-i4Q7EFnoExDOLj3XPnpehzqkC2arsjfG3Scb7o_CZ_lY1l28m_TohCl3Q3Cq_tK02ah5rgvnm2mrcW2e_l3wr3xyN4bSQvu_wu19dVXOkeLk1sPuX5wXCdI5t18q3oAnkrEtpX6wjp9XtE628viwPu3mdwptyZtsbzPDD352o6pDh9YRDu_4qhKIglINAm64wSM_bwatzNqUADGg_vvo8");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Leo</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Senior, Macho</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">Un alma sabia que busca un retiro tranquilo y un regazo cálido.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Una gata negra juguetona llamada Cleo." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBJq-4kSqIgK_vcZ_Y--7EznPLUamO4WbT-BqeAb0QimYSvR4PsN38NhM1atd5_AdLyLptZLWSgo1kouzUuEUByawsio-di3RqEc0-MIaBWiJaSuE6K3QBp21LQJF11pdeYZLsxP2IERcakQf3ru9157gSG3nFB266jUzQVn3G_0tcm3zinOgrEWYgm1z4cko_sxCcrPzAgwHAwFwGGZ-2O3XqaJ81V24BnTDaWEpT85xvkpWrDcuQ-uNDlqVXPUY_fdz_NP3AVXg");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Cleo</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Joven, Hembra</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">Curiosa y divertida, le encanta jugar con cualquier cosa que se mueva.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Un gato atigrado gris con penetrantes ojos verdes llamado Oliver." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBvppjmU4m0qrvsRkOfiaCvRXweheTHZukPf2RM5yVLnXXSXgpZOxy86zkT_YtmJlVouqd2GhdFXHZ1qSR-vLmyLzevVndeJPTnfNNvqi5x2NJiHXK5Ijw55be0KigZsm-vrAWTk_-55dKkgG9TfegX9O-R4Q4z8_5Zk4IFbz-M9sO4E4l_ED8sf3XM4_fEqM59F44MEZv5gDbml61mlFKW3kqLuOZHNoYsGITZtklsUVooP9SwuupQLLi1VjzFWHmadDWdZfRq8DE");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Oliver</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Adulto, Macho</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">Un caballero distinguido que disfruta de la buena compañía y la tranquilidad.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-md overflow-hidden transition-transform hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Una gatita calicó de colores vivos llamada Bella." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDTBVCXcOMx2bM41fd4Gm4Ps0ddU_LfypadLYShlRZyghLtdZfKGLIfAWevw6wk050myE5XZ24FiTkkeO8VfEwXlgi64yols1zNE1w_7Lwuvrb17xKqDL9_q7ZvyHnabtzu0_Dzyn55yv9C50fdrmmnwp5clFwYwMaFwkaFNSzxX4xpNZptoMKoZjdyPV032cmN3C-F4SKDkEiV-22uJR3OQHAAE2w85uGiGO47BCXSihwJDpwcPU_8BfiqR3qhTiMdABx4wXcMjXI");'></div>
+<div class="p-4 flex flex-col flex-grow">
+<p class="text-xl font-bold text-gray-800 dark:text-white">Bella</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Joven, Hembra</p>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-2 flex-grow">Una belleza con una personalidad igual de colorida. Le encanta ser el centro de atención.</p>
+<button class="mt-4 w-full flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-colors">Conóceme</button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center items-center mt-12 gap-2">
+<button class="flex items-center justify-center size-10 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-lg bg-primary text-white font-bold text-sm">1</button>
+<button class="flex items-center justify-center size-10 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors text-gray-700 dark:text-gray-300 font-bold text-sm">2</button>
+<button class="flex items-center justify-center size-10 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors text-gray-700 dark:text-gray-300 font-bold text-sm">3</button>
+<button class="flex items-center justify-center size-10 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary/10 dark:bg-background-dark/40 py-8 mt-12">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+<p class="text-sm text-gray-600 dark:text-gray-400">© 2024 Katze comunidad felina. Todos los derechos reservados.</p>
+<div class="flex gap-4">
+<a class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">Facebook</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">Instagram</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

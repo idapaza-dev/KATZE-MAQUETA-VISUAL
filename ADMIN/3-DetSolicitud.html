@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalles de Solicitud de Adopción</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="w-64 flex-shrink-0 bg-[#111a22] p-4 flex flex-col justify-between">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Katze logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCC4jvMU3ctJrnJXKM1ipD7LSducvsd88-t_qcGxC-zVkoch-o6ImnzV71NbWMaH8dLsOSo97n1wxr2iQ-d6hFUdN1kk0FJSpJ_YHd-KBphIoNCVziHFmz7MeJgPe2tb3U89zV-sDOAwxQ1XJF_9tm_vgesHPYEQbU_y0wOfUB0_TNYX7d5X_fWI4jUjZfTsjnnQm8u9xGq6U4RgFXvmNUTRjv10aKLbGmDp1umo1U1XpXWswOwLkwn8EVAbHiLtQrjKLloj7Bd3WI");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Katze</h1>
+<p class="text-[#92adc9] text-sm font-normal leading-normal">Panel de Administrador</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-[#233648] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary text-white" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">description</span>
+<p class="text-sm font-medium leading-normal">Solicitudes</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-[#233648] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">pets</span>
+<p class="text-sm font-medium leading-normal">Animales</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-[#233648] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-sm font-medium leading-normal">Adoptantes</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-[#233648] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Ajustes</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-[#233648] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">help_center</span>
+<p class="text-sm font-medium leading-normal">Ayuda</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-[#233648] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium leading-normal">Cerrar Sesión</p>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-6 lg:p-10 overflow-y-auto">
+<div class="max-w-7xl mx-auto">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 mb-6">
+<a class="text-gray-500 dark:text-[#92adc9] text-sm font-medium leading-normal hover:text-primary dark:hover:text-white" href="#">Panel</a>
+<span class="text-gray-500 dark:text-[#92adc9] text-sm font-medium leading-normal">/</span>
+<a class="text-gray-500 dark:text-[#92adc9] text-sm font-medium leading-normal hover:text-primary dark:hover:text-white" href="#">Solicitudes</a>
+<span class="text-gray-500 dark:text-[#92adc9] text-sm font-medium leading-normal">/</span>
+<span class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Solicitud #12345</span>
+</div>
+<!-- Page Heading & Actions -->
+<div class="flex flex-wrap justify-between items-start gap-4 mb-8">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-4">
+<h1 class="text-gray-900 dark:text-white text-3xl font-bold leading-tight">Solicitud #12345</h1>
+<div class="flex h-7 items-center justify-center gap-x-2 rounded-full bg-yellow-500/20 px-3">
+<p class="text-yellow-600 dark:text-yellow-400 text-xs font-bold leading-normal">Pendiente</p>
+</div>
+</div>
+<p class="text-gray-500 dark:text-[#92adc9] text-base font-normal leading-normal">Enviada el 24/05/2024 por Ana Pérez</p>
+</div>
+<div class="flex flex-1 sm:flex-initial gap-2 flex-wrap">
+<button class="flex min-w-[84px] items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined mr-2 !text-xl">check_circle</span>
+<span class="truncate">Aprobar</span>
+</button>
+<button class="flex min-w-[84px] items-center justify-center rounded-lg h-10 px-4 bg-red-600/20 dark:bg-red-500/20 text-red-700 dark:text-red-400 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-red-600/30 dark:hover:bg-red-500/30 transition-colors">
+<span class="material-symbols-outlined mr-2 !text-xl">cancel</span>
+<span class="truncate">Rechazar</span>
+</button>
+<button class="flex min-w-[84px] items-center justify-center rounded-lg h-10 px-4 bg-white dark:bg-[#233648] text-gray-800 dark:text-white text-sm font-bold leading-normal tracking-[0.015em] border border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-[#2e445a] transition-colors">
+<span class="material-symbols-outlined mr-2 !text-xl">mail</span>
+<span class="truncate">Contactar por Email</span>
+</button>
+</div>
+</div>
+<!-- Main Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Left Column: Applicant and Form Details -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<!-- Animal Info Card -->
+<div class="bg-white dark:bg-[#1c2a38] p-6 rounded-xl border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Animal de Interés</h2>
+<div class="flex items-center gap-4 bg-gray-50 dark:bg-background-dark p-4 rounded-lg">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-16" data-alt="Photo of a cat named Mochi" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3UPKLqgpA6a-dR5PHYZcX_PJ-E1FHPxjMzgXLDx_WKna3IoOrP1IgXhPva9RQJIGNIqt_frsVyjKRCxdLk7DxaBqGdeWzmJd092s90xaDaftUlKxUf2CvtYXJBaI12dzL8RG2P7QjZfhTDeJwugE7Peip86HK3CnjuBTm4jaiN-QfJyWWMsNIwmpNdbiy76ZKuhgeXGUY70-dRGQaJukiny2B3jN3ytAH3xRTuDQ7Lcw0uy0A5e4bTxe8EwuQ0SeoCr1cAEZNyRA");'></div>
+<div class="flex-1">
+<a class="text-lg font-bold text-primary hover:underline" href="#">Mochi</a>
+<p class="text-sm text-gray-500 dark:text-gray-400">ID Animal: #GATO-087</p>
+</div>
+<a class="flex items-center justify-center rounded-lg h-9 px-3 bg-primary/20 text-primary text-sm font-bold hover:bg-primary/30 transition-colors" href="#">
+<span class="truncate">Ver Perfil</span>
+<span class="material-symbols-outlined ml-1 !text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Applicant Info Card -->
+<div class="bg-white dark:bg-[#1c2a38] p-6 rounded-xl border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Información del Solicitante</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4 text-sm">
+<div><p class="text-gray-500 dark:text-gray-400">Nombre Completo</p><p class="text-gray-800 dark:text-gray-200 font-medium">Ana Pérez García</p></div>
+<div><p class="text-gray-500 dark:text-gray-400">Email</p><p class="text-gray-800 dark:text-gray-200 font-medium">ana.perez@email.com</p></div>
+<div><p class="text-gray-500 dark:text-gray-400">Teléfono</p><p class="text-gray-800 dark:text-gray-200 font-medium">+34 612 345 678</p></div>
+<div><p class="text-gray-500 dark:text-gray-400">Ubicación</p><p class="text-gray-800 dark:text-gray-200 font-medium">Madrid, España</p></div>
+</div>
+</div>
+<!-- Form Responses Card -->
+<div class="bg-white dark:bg-[#1c2a38] p-6 rounded-xl border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Respuestas del Formulario</h2>
+<div class="space-y-6">
+<div>
+<h3 class="font-bold text-gray-700 dark:text-gray-300 mb-2 border-b border-gray-200 dark:border-gray-700 pb-2">Hogar y Estilo de Vida</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4 text-sm mt-3">
+<div><p class="text-gray-500 dark:text-gray-400">Tipo de Vivienda</p><p class="text-gray-800 dark:text-gray-200 font-medium">Piso</p></div>
+<div><p class="text-gray-500 dark:text-gray-400">¿Vive solo/a?</p><p class="text-gray-800 dark:text-gray-200 font-medium">No, con pareja</p></div>
+<div><p class="text-gray-500 dark:text-gray-400">Experiencia con mascotas</p><p class="text-gray-800 dark:text-gray-200 font-medium">Sí, he tenido gatos antes</p></div>
+<div><p class="text-gray-500 dark:text-gray-400">¿Hay otros animales en casa?</p><p class="text-gray-800 dark:text-gray-200 font-medium">No</p></div>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-gray-700 dark:text-gray-300 mb-2 border-b border-gray-200 dark:border-gray-700 pb-2">Compromiso</h3>
+<div class="grid grid-cols-1 gap-4 text-sm mt-3">
+<div>
+<p class="text-gray-500 dark:text-gray-400">¿Comprende la responsabilidad financiera?</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">Sí, estoy preparada para los gastos veterinarios, alimentación y otros cuidados necesarios.</p>
+</div>
+<div>
+<p class="text-gray-500 dark:text-gray-400">¿Qué haría si se muda de casa?</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">Buscaría una vivienda que admita mascotas. El gato es parte de mi familia y vendría conmigo.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Admin Tools -->
+<div class="lg:col-span-1 flex flex-col gap-6">
+<!-- History Log Card -->
+<div class="bg-white dark:bg-[#1c2a38] p-6 rounded-xl border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Historial de la Solicitud</h2>
+<ul class="space-y-4">
+<li class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-yellow-500/20 flex items-center justify-center">
+<span class="material-symbols-outlined !text-sm text-yellow-500">hourglass_top</span>
+</div>
+<div class="w-px flex-1 bg-gray-200 dark:bg-gray-700"></div>
+</div>
+<div>
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">Estado cambiado a <span class="font-bold">Pendiente</span></p>
+<p class="text-xs text-gray-500 dark:text-gray-400">25/05/2024 15:00 - por Admin_A</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined !text-sm text-primary">add</span>
+</div>
+</div>
+<div>
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">Solicitud creada</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">24/05/2024 10:30</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Internal Notes Card -->
+<div class="bg-white dark:bg-[#1c2a38] p-6 rounded-xl border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Notas Internas</h2>
+<div class="flex flex-col gap-4">
+<div class="text-sm bg-gray-50 dark:bg-background-dark p-3 rounded-lg">
+<p class="text-gray-800 dark:text-gray-200">La solicitante parece muy responsable. Sería bueno llamarla para confirmar algunos detalles sobre el espacio exterior al que tendría acceso el gato.</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">- Admin_A, 25/05/2024</p>
+</div>
+<textarea class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-background-dark text-gray-800 dark:text-gray-200 text-sm p-3 focus:ring-primary focus:border-primary" placeholder="Añadir una nueva nota..." rows="4"></textarea>
+<button class="flex w-full items-center justify-center rounded-lg h-10 px-4 bg-gray-200 dark:bg-[#233648] text-gray-800 dark:text-white text-sm font-bold hover:bg-gray-300 dark:hover:bg-[#2e445a] transition-colors">
+<span class="truncate">Guardar Nota</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

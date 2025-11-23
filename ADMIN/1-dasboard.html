@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Animales - Katze Comunidad Felina</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#fcfaf8",
+                        "background-dark": "#221910",
+                        "text-light": "#1b140d",
+                        "text-dark": "#f8f7f6",
+                        "subtext-light": "#9a734c",
+                        "subtext-dark": "#a19182",
+                        "border-light": "#e7dbcf",
+                        "border-dark": "#3f3020",
+                        "surface-light": "#f3ede7",
+                        "surface-dark": "#2c2115",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="w-64 shrink-0 bg-background-light dark:bg-background-dark border-r border-border-light dark:border-border-dark p-4 flex flex-col justify-between">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-3 px-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Logo de Katze Comunidad Felina" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCRoV0u_BJwW1si7WJ01RXb-a3xarkGCRFpj2cgaoCIvC3JFgfNMayNyeqxyfb2pW5nouGW65ZnZN4h08636VkjZZlFDRqarYbh2c8zhlilRy0PK9JpiKlU565rzTl28PWb-OOr_yoS6eaaFfw_sCpn8PxgNYK3gJSNQl19625cmd1Js7oZxxO8zIX2a_XtpEczkkYoGkDIWZ-9YeFI03zBABryFO64twVJg1Q_ksJbXdKWcw0793Q6qVVal59rsD6zbEwL2u7eI0");'></div>
+<div class="flex flex-col">
+<h1 class="text-text-light dark:text-text-dark text-base font-bold">Katze</h1>
+<p class="text-subtext-light dark:text-subtext-dark text-sm font-normal">Comunidad Felina</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">pets</span>
+<p class="text-sm font-bold">Gestión de Animales</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-sm font-medium">Adopciones</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-sm font-medium">Voluntarios</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-text-light dark:text-text-dark hover:bg-surface-light dark:hover:bg-surface-dark" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium">Ajustes</p>
+</a>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark text-sm font-bold gap-2 hover:bg-primary/20 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined">logout</span>
+<span class="truncate">Cerrar Sesión</span>
+</button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="max-w-7xl mx-auto flex flex-col gap-6">
+<!-- PageHeading -->
+<header class="flex flex-wrap justify-between items-center gap-4">
+<div class="flex flex-col gap-2">
+<h1 class="text-text-light dark:text-text-dark text-3xl font-black tracking-tight">Gestión de Animales</h1>
+<p class="text-subtext-light dark:text-subtext-dark text-base font-normal">Añade, edita y gestiona la información de todos los animales.</p>
+</div>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-primary text-white gap-2 text-sm font-bold px-5 shadow-sm hover:bg-primary/90">
+<span class="material-symbols-outlined text-base">add</span>
+<span class="truncate">Añadir Nuevo Animal</span>
+</button>
+</header>
+<!-- ToolBar + Chips -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-wrap justify-between items-center gap-4 p-4 rounded-xl border border-border-light dark:border-border-dark bg-background-light dark:bg-surface-dark">
+<div class="relative w-full max-w-sm">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-subtext-light dark:text-subtext-dark">search</span>
+<input class="w-full h-10 pl-10 pr-4 rounded-lg bg-surface-light dark:bg-background-dark border-border-light dark:border-border-dark focus:ring-2 focus:ring-primary focus:border-primary transition-colors text-sm" placeholder="Buscar por nombre o ID..." type="text"/>
+</div>
+<div class="flex items-center gap-2">
+<p class="text-sm text-subtext-light dark:text-subtext-dark shrink-0">Ver como:</p>
+<div class="flex gap-1 p-1 rounded-lg bg-surface-light dark:bg-background-dark">
+<button class="p-1.5 rounded-md text-subtext-light dark:text-subtext-dark bg-background-light dark:bg-surface-dark shadow-sm">
+<span class="material-symbols-outlined">view_list</span>
+</button>
+<button class="p-1.5 rounded-md text-subtext-light dark:text-subtext-dark hover:bg-background-light dark:hover:bg-surface-dark">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 text-primary px-4">
+<p class="text-sm font-medium">Todos</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark hover:bg-primary/20 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary px-4">
+<p class="text-sm font-medium">En adopción</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark hover:bg-primary/20 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary px-4">
+<p class="text-sm font-medium">Adoptado</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark hover:bg-primary/20 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary px-4">
+<p class="text-sm font-medium">En acogida</p>
+</button>
+</div>
+</div>
+<!-- Table -->
+<div class="overflow-x-auto">
+<div class="inline-block min-w-full align-middle">
+<div class="overflow-hidden rounded-xl border border-border-light dark:border-border-dark">
+<table class="min-w-full divide-y divide-border-light dark:divide-border-dark">
+<thead class="bg-surface-light/50 dark:bg-surface-dark/50">
+<tr>
+<th class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-text-light dark:text-text-dark sm:pl-6 w-12" scope="col">
+<input class="h-4 w-4 rounded border-border-light dark:border-border-dark text-primary focus:ring-primary" type="checkbox"/>
+</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark min-w-[200px]" scope="col">Nombre</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark" scope="col">Edad</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark" scope="col">Género</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark" scope="col">Estado</th>
+<th class="relative py-3.5 pl-3 pr-4 sm:pr-6" scope="col">
+<span class="sr-only">Acciones</span>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light dark:divide-border-dark bg-background-light dark:bg-surface-dark">
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium sm:pl-6">
+<input class="h-4 w-4 rounded border-border-light dark:border-border-dark text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Foto de Mochi" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcvJL7cqtzyR59qqdTL2DlGIyGUofZo4axOeW_oTNBPrvwgnaowfoWGe6N2xpWsuI68TqC8pI_EfUqFs7wnBEmIXtdCDnU8Kcbh-a5azCVAKvfsOVFIxEcVGO4VZ8lOXiIFuiyexLM1bJL0bagiPA-TAuj57XY43JMevc9vvYok9Xjmgi3OavErrKrlCXK9fYdpSfcl-c-5fLWELVwcsBdb_R8MmqcPLZN2i-Iz2mkjuSNedonW8NnbbczDQil6S6nJZa5I6_lNu8");'></div>
+<span class="font-medium text-text-light dark:text-text-dark">Mochi</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">2 años</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">Macho</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-md bg-green-100 dark:bg-green-900/50 px-2 py-1 text-xs font-medium text-green-700 dark:text-green-400">En adopción</span>
+</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<a class="text-primary hover:text-primary/80" href="#">Editar<span class="sr-only">, Mochi</span></a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium sm:pl-6">
+<input class="h-4 w-4 rounded border-border-light dark:border-border-dark text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Foto de Luna" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAf4L_pYP-d4NBDs1MoL7YkOqThCoZ9UOjAWT9SZpmZghVu5gRKLcRG2f2GntPxGe13iFdxep1nxvGPz5kZ2KvE-3QMxFSBdlM-dp--WwS6koRYguBYYSOkcNm0MMxnp5lzQ2jIxdrtWX1-NnGp85so1-GGBetXCk3R91BnGjlerwTXOMj6TZNDAWT0NT1686ZJXlQz7bI-rKZRSghFn7oE1-BTZ1HNa071G8ff_3hp2jfZrem3GRasiDZHk43CVpuMfy4m68O5jqI");'></div>
+<span class="font-medium text-text-light dark:text-text-dark">Luna</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">5 años</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">Hembra</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-md bg-blue-100 dark:bg-blue-900/50 px-2 py-1 text-xs font-medium text-blue-700 dark:text-blue-400">Adoptado</span>
+</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<a class="text-primary hover:text-primary/80" href="#">Editar<span class="sr-only">, Luna</span></a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium sm:pl-6">
+<input class="h-4 w-4 rounded border-border-light dark:border-border-dark text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Foto de Simba" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDdXZFL5TW4ygHMEpZZGcbfdAcPb5E0A5pANJxxcBlGekxE5suL-NHRY_JdoPgduibgyZRbljnNqYvFFk6zgnvGAHIU3WSeW0L3U_al4dbG-UQOR1fE9N6P3uq-oht3uAmUmSCX7XBWLjMQoZSFTrC0W0RDZDJrJAn_dnTph9RSQqbPWjNDfOvzFNmz1jM-3_FzSNa_oJgzUTBqsNqg0mmGgqvefiS5EEf1cusnx_3hwG3yGfjo_kTk7tq2GB1Sf97HHkUyiEmiOi8");'></div>
+<span class="font-medium text-text-light dark:text-text-dark">Simba</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">1 año</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">Macho</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-md bg-yellow-100 dark:bg-yellow-900/50 px-2 py-1 text-xs font-medium text-yellow-800 dark:text-yellow-400">En acogida</span>
+</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<a class="text-primary hover:text-primary/80" href="#">Editar<span class="sr-only">, Simba</span></a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium sm:pl-6">
+<input class="h-4 w-4 rounded border-border-light dark:border-border-dark text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Foto de Nala" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtnf39GToHb0zRehQ5VScybIIgc66oioAjABgrrbt384v0FHoojt6RvN4y1vG6JyydpuUySjDyQqj1Po4DdTd3JM2Dkn1PfHcI_D1TeiREgtKhuZLLKONKlrkm7FqaNspc-ha6J2yunVcszwXXWvKZIEH1f88Uil_IMZqxSTAjj1-CTKJYFB23AtUR9hCp05D1-peLxtVlWC7XDF8vk-9bukOnwmVloFLaS_OqJlrvAUW8x-vSA3druwmMecc9Wtr-y2b_kjdgJB8");'></div>
+<span class="font-medium text-text-light dark:text-text-dark">Nala</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">3 años</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtext-light dark:text-subtext-dark">Hembra</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-md bg-green-100 dark:bg-green-900/50 px-2 py-1 text-xs font-medium text-green-700 dark:text-green-400">En adopción</span>
+</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<a class="text-primary hover:text-primary/80" href="#">Editar<span class="sr-only">, Nala</span></a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<nav class="flex items-center justify-between border-t border-border-light dark:border-border-dark px-4 sm:px-0 pt-6">
+<div class="flex w-0 flex-1">
+<a class="inline-flex items-center border-t-2 border-transparent pr-1 pt-4 text-sm font-medium text-subtext-light dark:text-subtext-dark hover:border-gray-300 dark:hover:border-gray-500 hover:text-text-light dark:hover:text-text-dark" href="#">
+<span class="material-symbols-outlined mr-3 h-5 w-5">arrow_back</span>
+                            Anterior
+                        </a>
+</div>
+<div class="hidden md:flex">
+<a class="inline-flex items-center border-t-2 border-transparent px-4 pt-4 text-sm font-medium text-subtext-light dark:text-subtext-dark hover:border-gray-300 dark:hover:border-gray-500 hover:text-text-light dark:hover:text-text-dark" href="#">1</a>
+<a aria-current="page" class="inline-flex items-center border-t-2 border-primary px-4 pt-4 text-sm font-medium text-primary" href="#">2</a>
+<a class="inline-flex items-center border-t-2 border-transparent px-4 pt-4 text-sm font-medium text-subtext-light dark:text-subtext-dark hover:border-gray-300 dark:hover:border-gray-500 hover:text-text-light dark:hover:text-text-dark" href="#">3</a>
+<span class="inline-flex items-center border-t-2 border-transparent px-4 pt-4 text-sm font-medium text-subtext-light dark:text-subtext-dark">...</span>
+<a class="inline-flex items-center border-t-2 border-transparent px-4 pt-4 text-sm font-medium text-subtext-light dark:text-subtext-dark hover:border-gray-300 dark:hover:border-gray-500 hover:text-text-light dark:hover:text-text-dark" href="#">10</a>
+</div>
+<div class="flex w-0 flex-1 justify-end">
+<a class="inline-flex items-center border-t-2 border-transparent pl-1 pt-4 text-sm font-medium text-subtext-light dark:text-subtext-dark hover:border-gray-300 dark:hover:border-gray-500 hover:text-text-light dark:hover:text-text-dark" href="#">
+                            Siguiente
+                            <span class="material-symbols-outlined ml-3 h-5 w-5">arrow_forward</span>
+</a>
+</div>
+</nav>
+</div>
+</main>
+</div>
+</body></html>
